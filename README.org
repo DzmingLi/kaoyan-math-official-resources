@@ -63,10 +63,6 @@ nix build .#collections --out-link results-collections
 
 各专题的题目与解析源文件均可单独编译，共用模板位于 [[file:真题分类汇编/template.typ][真题分类汇编/template.typ]]。构建脚本只负责批量编译，不维护派生源文件。
 
-*** 排版字体
-
-字体由 Nix 按锁定版本生成，无需在系统中另外安装。=nix build .#fonts= 与 =nix build .#math-fonts= 可单独构建所用的方正字体与数学字体。
-
 ** 友情链接
 
 - [[https://github.com/DzmingLi/408-official-resources][408 官方考试资料]]：计算机学科专业基础（408）官方资料。
