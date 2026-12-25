@@ -372,3 +372,107 @@ quad f_+'(1)=lim_(x->1^+)(x^2-1/3-2/3)/(x-1)=2, $
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1993 数五 7])[
+运用导数的知识作函数 $y=(x+6)e^(1/x)$ 的图形.
+#ezexam.solution(show-number: false)[
+定义域为 $(-infinity,0)∪(0,+infinity)$. 求导得
+$ y'=((x-3)(x+2))/x^2 e^(1/x), quad y''=(13x+6)/x^4 e^(1/x). $
+因此在 $(-infinity,-2)$、$(3,+infinity)$ 上递增，在 $(-2,0)$、$(0,3)$ 上递减. 极大值为 $y(-2)=4/sqrt(e)$，极小值为 $y(3)=9e^(1/3)$. 在 $(-infinity,-6/13)$ 上 $y''<0$，在 $(-6/13,0)$、$(0,+infinity)$ 上 $y''>0$，拐点为 $(-6/13,72/13 e^(-13/6))$.
+
+$lim_(x arrow 0^+)y=+infinity$，$lim_(x arrow 0^-)y=0$，故 $x=0$ 为竖直渐近线. 又 $lim_(x arrow ±infinity)[y-x]=7$，所以 $y=x+7$ 为斜渐近线. 曲线与 $x$ 轴交于 $(-6,0)$，图形如下.
+#cetz.canvas({
+  import cetz.draw: *
+  let f(x) = (x + 6) * calc.exp(1 / x)
+  let p(x,y) = (0.38 * x,0.28 * y)
+  line(p(-10,0),p(10,0),mark: (end: ">"))
+  line(p(0,-4),p(0,24),mark: (end: ">"))
+  line(p(-10,-3),p(10,17),stroke: (dash: "dashed"))
+  line(..range(301).map(i => {let x = -10 + 9.98 * i / 300; p(x,f(x))}))
+  line(..range(301).map(i => {let x = 0.85 + 9.15 * i / 300; p(x,f(x))}))
+  line(p(-2,0),p(-2,f(-2)),p(0,f(-2)),stroke: (dash: "dashed"))
+  line(p(3,0),p(3,f(3)),p(0,f(3)),stroke: (dash: "dashed"))
+  circle(p(0,0),radius: 0.035,fill: white)
+  content(p(-0.4,-0.8), $O$)
+  content(p(10.5,0), $x$)
+  content(p(-0.4,24.5), $y$)
+  content(p(-7,-0.8), $-7$)
+  content(p(-2,-0.8), $-2$)
+  content(p(3,-0.8), $3$)
+  content(p(-0.6,7), $7$)
+  content(p(1.2,3.1), $4/sqrt(e)$)
+  content(p(-1.8,f(3)), $9e^(1/3)$)
+  content(p(7.5,12.4), $y=x+7$)
+})
+]
+]
+
+#ezexam.question(label: n => [1995 数四 1（1）])[
+设 $f(x)=(1-x)/(1+x)$，则 $f^(n)(x)=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+由 $f(x)=-1+2/(1+x)$，得 $f^(n)(x)=2(-1)^n n!/(1+x)^(n+1)$（$n>=1$）.
+]
+]
+
+#ezexam.question(label: n => [2005 数二 1])[
+设 $y=(1+sin x)^x$，则 $dif y|_(x=pi)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$-pi dif x$.
+]
+]
+
+#ezexam.question(label: n => [2007 数一 5、数二 6])[
+设函数 $f(x)$ 在 $(0,+infinity)$ 内具有二阶导数，且 $f''(x)>0$，令 $u_n=f(n) (n=1,2,dots)$，则下列结论正确的是
+#choices([若 $u_1>u_2$，则 ${u_n}$ 必收敛.],[若 $u_1>u_2$，则 ${u_n}$ 必发散.],[若 $u_1<u_2$，则 ${u_n}$ 必收敛.],[若 $u_1<u_2$，则 ${u_n}$ 必发散.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]
+
+#ezexam.question(label: n => [2008 数三 3])[
+已知 $f(x,y)=e^(sqrt(x^2+y^4))$，则（　）.
+#choices([$f'_x(0,0),f'_y(0,0)$ 都存在], [$f'_x(0,0)$ 不存在，$f'_y(0,0)$ 存在], [$f'_x(0,0)$ 存在，$f'_y(0,0)$ 不存在], [$f'_x(0,0),f'_y(0,0)$ 都不存在])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2017 数一 9])[
+已知函数 $f(x)=1/(1+x^2)$，则 $f^((3))(0)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+0.
+]
+]
+
+#ezexam.question(label: n => [2020 数二 4])[
+已知函数 $f(x)=x^2 ln(1-x)$，当 $n>=3$ 时，$f^((n))(0)=$（　）.
+#choices([$-n!/(n-2)$.],[$n!/(n-2)$.],[$-(n-2)!/n$.],[$(n-2)!/n$.])
+#ezexam.solution(show-number: false)[
+A.
+]
+]
+
+#ezexam.question(label: n => [2022 数三 13])[
+已知函数 $f(x)=e^(sin x)+e^(-sin x)$，则 $f^((3))(2pi)=$#fillin[].
+#ezexam.solution(show-number: false)[
+$0$. 分析　本题考查导数运算及奇偶性、周期性. 解　$f(-x)=f(x)$，所以 $f$ 为偶函数，$f'$ 为奇函数，$f''$ 为偶函数，三阶导数为奇函数. 又 $f(x+2pi)=f(x)$，其各阶导数也以 $2pi$ 为周期，因此 $f^((3))(2pi)=f^((3))(0)=0$. 典型错误　直接计算三阶导数虽然可行，但计算繁复且容易出错.
+]
+]
+
+#ezexam.question(label: n => [2022 数二 17])[
+已知函数 $f(x)$ 在 $x=1$ 处可导，且 $lim_(x->0)(f(e^(x^2))-3f(1+sin^2 x))/x^2=2$，求 $f'(1)$.
+#ezexam.solution(show-number: false)[
+分析　本题考查导数定义、可导与连续的关系、等价无穷小及重要极限. 由可导性知 $f$ 在1处连续，故分子极限为 $-2f(1)$. 因题设极限有限，分子趋于0，故 $f(1)=0$. 所以
+$ 2=lim_(x->0)[frac(f(e^(x^2))-f(1),e^(x^2)-1)frac(e^(x^2)-1,x^2)-3frac(f(1+sin^2 x)-f(1),sin^2 x)frac(sin^2 x,x^2)]
+=f'(1)-3f'(1)=-2f'(1). $
+故 $f'(1)=-1$. 典型错误　直接用洛必达法则，但题设只保证在1处可导，未保证其邻域可导或导函数连续；没有利用可导与连续的关系；书写中漏掉极限符号.
+]
+]
+
+#ezexam.question(label: n => [2024 数二 14])[
+已知函数 $f(x)=x^2(e^x+1)$，则 $f^((5))(1)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$31e$.
+]
+]

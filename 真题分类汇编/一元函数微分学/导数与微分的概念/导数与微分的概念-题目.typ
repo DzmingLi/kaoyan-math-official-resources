@@ -229,3 +229,104 @@ $ F(x)=cases((f(x)+a sin x)/x & x!=0,A & x=0) $
 #choices([$0<dif y<Delta y$.],[$0<Delta y<dif y$.],[$Delta y<dif y<0$.],[$dif y<Delta y<0$.])
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1995 数一 2（2）、数二 2（2）])[
+设在 $[0,1]$ 上 $f''(x)>0$，则下列大小顺序正确的是（　）.
+#choices[$f'(1)>f'(0)>f(1)-f(0)$][$f'(1)>f(1)-f(0)>f'(0)$][$f(1)-f(0)>f'(1)>f'(0)$][$f'(1)>f(0)-f(1)>f'(0)$]
+]
+
+#ezexam.question(label: n => [1995 数三 2（4）])[
+设函数 $f(x)$ 在 $[0,1]$ 上 $f'''(x)>0$，且 $f''(0)=0$，则下列大小顺序正确的是（　）.
+#choices[$f'(1)>f'(0)>f(1)-f(0)$][$f'(1)>f(1)-f(0)>f'(0)$][$f(1)-f(0)>f'(1)>f'(0)$][$f'(1)>f(0)-f(1)>f'(0)$]
+]
+
+#ezexam.question(label: n => [1995 数四 1（2）、数五 1（2）])[
+设 $Z=x y f(y/x)$，$f(u)$ 可导，则 $x Z_x+y Z_y=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1995 数四 1（3）、数五 1（3）])[
+设 $f'(ln x)=1+x$，则 $f(x)=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1996 数三 2（3）])[
+设 $f(x)$ 处处可导，则（　）.
+#choices[当 $lim_(x arrow -infinity)f(x)=-infinity$，必有 $lim_(x arrow -infinity)f'(x)=-infinity$][当 $lim_(x arrow -infinity)f'(x)=-infinity$，必有 $lim_(x arrow -infinity)f(x)=-infinity$][当 $lim_(x arrow +infinity)f(x)=+infinity$，必有 $lim_(x arrow +infinity)f'(x)=+infinity$][当 $lim_(x arrow +infinity)f'(x)=+infinity$，必有 $lim_(x arrow +infinity)f(x)=+infinity$]
+]
+
+#ezexam.question(label: n => [1996 数五 2（2）])[
+下述各选项正确的是（　）.
+#choices[若 $lim_(x arrow +infinity)f'(x)=+infinity$，则 $lim_(x arrow +infinity)f(x)=+infinity$][若 $lim_(x arrow +infinity)f(x)=+infinity$，则 $lim_(x arrow +infinity)f'(x)=+infinity$][若 $lim_(x arrow -infinity)f'(x)=-infinity$，则 $lim_(x arrow -infinity)f(x)=-infinity$][若 $lim_(x arrow -infinity)f(x)=-infinity$，则 $lim_(x arrow -infinity)f'(x)=-infinity$]
+]
+
+#ezexam.question(label: n => [2000 数一 2（1）])[
+设 $f(x),g(x)$ 是恒大于零的可导函数，且 $f'(x)g(x)-f(x)g'(x)<0$，则当 $a<x<b$ 时，有（　）.
+#choices[$f(x)g(b)>f(b)g(x)$.][$f(x)g(a)>f(a)g(x)$.][$f(x)g(x)>f(b)g(b)$.][$f(x)g(x)>f(a)g(a)$.]
+]
+
+#ezexam.question(label: n => [2000 数二 2（3）])[
+设函数 $f(x),g(x)$ 是大于零的可导函数，且 $f'(x)g(x)-f(x)g'(x)<0$，则当 $a<x<b$ 时，有（　）.
+#choices[$f(x)g(b)>f(b)g(x)$.][$f(x)g(a)>f(a)g(x)$.][$f(x)g(x)>f(b)g(b)$.][$f(x)g(x)>f(a)g(a)$.]
+]
+
+#ezexam.question(label: n => [2002 数二 5])[
+已知函数 $f(x)$ 在 $(0,+infinity)$ 内可导，$f(x)>0,lim_(x->+infinity) f(x)=1$，且满足
+$ lim_(h->0) ((f(x+h x))/(f(x)))^(1/h)=e^(1/x), $
+求 $f(x)$.
+]
+
+#ezexam.question(label: n => [2004 数一 2])[
+已知 $f'(e^x)=x e^(-x)$，且 $f(1)=0$，则 $f(x)=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2004 数三 11、数四 11])[
+设 $f'(x)$ 在 $[a,b]$ 上连续，且 $f'(a)>0,f'(b)<0$，则下列结论中错误的是
+#choices([至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)>f(a)$.],[至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)>f(b)$.],[至少存在一点 $x_0 in (a,b)$，使得 $f'(x_0)=0$.],[至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)=0$.])
+]
+
+#ezexam.question(label: n => [2012 数一 9])[
+若函数 $f(x)$ 满足方程 $f''(x)+f'(x)-2f(x)=0$ 及 $f''(x)+f(x)=2e^x$，则 $f(x)=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2014 数一 2、数二 3、数三 4])[
+设函数 $f(x)$ 具有2阶导数，$g(x)=f(0)(1-x)+f(1)x$，则在区间 $[0,1]$ 上
+#choices([当 $f'(x)>=0$ 时，$f(x)>=g(x)$.],[当 $f'(x)>=0$ 时，$f(x)<=g(x)$.],[当 $f''(x)>=0$ 时，$f(x)>=g(x)$.],[当 $f''(x)>=0$ 时，$f(x)<=g(x)$.])
+]
+
+#ezexam.question(label: n => [2017 数一 2、数三 3])[
+设函数 $f(x)$ 可导，且 $f(x)f'(x)>0$，则（　）.
+#choices([$f(1)>f(-1)$],[$f(1)<f(-1)$],[$abs(f(1))>abs(f(-1))$],[$abs(f(1))<abs(f(-1))$])
+]
+
+#ezexam.question(label: n => [2018 数三 12])[
+设函数 $f(x)$ 满足 $f(x+Delta x)-f(x)=2x f(x)Delta x+o(Delta x)$（$Delta x->0$），且 $f(0)=2$，则 $f(1)=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2020 数一 2])[
+设函数 $f(x)$ 在区间 $(-1,1)$ 内有定义，且 $lim_(x->0)f(x)=0$，则（　）.
+#choices([当 $lim_(x->0)f(x)/sqrt(abs(x))=0$ 时，$f(x)$ 在 $x=0$ 处可导.],[当 $lim_(x->0)f(x)/x^2=0$ 时，$f(x)$ 在 $x=0$ 处可导.],[当 $f(x)$ 在 $x=0$ 处可导时，$lim_(x->0)f(x)/sqrt(abs(x))=0$.],[当 $f(x)$ 在 $x=0$ 处可导时，$lim_(x->0)f(x)/x^2=0$.])
+]
+
+#ezexam.question(label: n => [2020 数二 6])[
+设函数 $f(x)$ 在区间 $[-2,2]$ 上可导，且 $f'(x)>f(x)>0$，则（　）.
+#choices([$f(-2)/f(-1)>1$.],[$f(0)/f(-1)>e$.],[$f(1)/f(-1)<e^2$.],[$f(2)/f(-1)<e^3$.])
+]
+
+#ezexam.question(label: n => [2022 数一 1])[
+设函数 $f(x)$ 满足 $lim_(x->1)f(x)/(ln x)=1$，则（　）.
+#choices([$f(1)=0$.],[$lim_(x->1)f(x)=0$.],[$f'(1)=1$.],[$lim_(x->1)f'(x)=1$.])
+]
+
+#ezexam.question(label: n => [2024 数一 4])[
+设函数 $f(x)$ 在区间 $(-1,1)$ 内有定义，且 $lim_(x->0) f(x)=0$，则（　）.
+#choices([当 $lim_(x->0) f(x)/x=m$ 时，$f'(0)=m$.],[当 $f'(0)=m$ 时，$lim_(x->0) f(x)/x=m$.],[当 $lim_(x->0) f(x)/x=m$ 时，$f'(0)!=m$.],[当 $f'(0)=m$ 时，$lim_(x->0) f(x)/x!=m$.])
+]
+
+#ezexam.question(label: n => [2025 数二 7])[
+设函数 $f(x)$ 连续，给出下列四个条件：
+
+① $lim_(x->0) (abs(f(x))-f(0))/x$ 存在；② $lim_(x->0) (f(x)-abs(f(0)))/x$ 存在；
+
+③ $lim_(x->0) abs(f(x))/x$ 存在；④ $lim_(x->0) (abs(f(x))-abs(f(0)))/x$ 存在. 其中能得到“$f(x)$ 在 $x=0$ 处可导”的条件的个数是（　）.
+#choices([1.],[2.],[3.],[4.])
+]

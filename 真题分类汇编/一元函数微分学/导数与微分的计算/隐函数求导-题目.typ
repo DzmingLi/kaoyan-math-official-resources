@@ -76,3 +76,16 @@
 已知函数 $f(x)$ 在 $(-infinity,+infinity)$ 上连续，且 $f(x)=(x+1)^2+2integral_0^x f(t) dif t$，则当 $n>=2$ 时，$f^((n))(0)=$#fillin(len: 4em)[].
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1999 数二 1（2）])[
+设函数 $y=y(x)$ 由方程 $ln(x^2+y)=x^3 y+sin x$ 确定，则 $frac(dif y,dif x)|_(x=0)=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1999 数四 1（2）])[
+设 $f(x,y,z)=e^x y z^2$，其中 $z=z(x,y)$ 是由 $x+y+z+x y z=0$ 确定的隐函数，则 $f'_x (0,1,-1)=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2000 数二 1（2）])[
+设函数 $y=y(x)$ 由方程 $2^(x y)=x+y$ 所确定，则 $dif y|_(x=0)=$ #fillin(len: 4em)[].
+]

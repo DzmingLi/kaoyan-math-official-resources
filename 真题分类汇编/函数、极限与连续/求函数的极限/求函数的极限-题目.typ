@@ -414,3 +414,69 @@ $lim_(x->0)(integral_0^x t ln(1+t sin t)dif t)/(1-cos x^2)=$ #fillin(len: 4em)[]
 设某商品的需求量 $D$ 和供给量 $S$，各自对价格 $p$ 的函数为 $D(p)=a/p^2,S(p)=b p$，且 $p$ 是时间 $t$ 的函数并满足方程 $(dif p)/(dif t)=k[D(p)-S(p)]$（$a,b,k$ 为正常数），求：（1）需求量与供给量相等时的均衡价格 $p_e$；（2）当 $t=0,p=1$ 时的价格函数 $p(t)$；（3）$lim_(t->+infinity)p(t)$.
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1987 数三 1（1）、数四 1（1）])[
+$lim_(x->0)e^(1/x)=infinity$.（　）
+]
+
+#ezexam.question(label: n => [1988 数三 1（1）、数四 1（1）])[
+若 $lim_(x->x_0)f(x)$ 与 $lim_(x->x_0)f(x)g(x)$ 均存在，则 $lim_(x->x_0)g(x)$ 必存在.（　）
+]
+
+#ezexam.question(label: n => [2000 数三 2（1）])[
+设对任意的 $x$，总有 $phi(x)<=f(x)<=g(x)$，且 $lim_(x->infinity)[g(x)-phi(x)]=0$，则 $lim_(x->infinity)f(x)$（　）.
+#choices[存在且等于零.][存在但不一定为零.][一定不存在.][不一定存在.]
+]
+
+#ezexam.question(label: n => [2004 数三 8、数四 8])[
+设 $f(x)$ 在 $(-infinity,+infinity)$ 内有定义，且 $lim_(x->infinity) f(x)=a$，$g(x)=cases(f(1/x) & x!=0,0 & x=0)$，则
+#choices([$x=0$ 必是 $g(x)$ 的第一类间断点.],[$x=0$ 必是 $g(x)$ 的第二类间断点.],[$x=0$ 必是 $g(x)$ 的连续点.],[$g(x)$ 在点 $x=0$ 处的连续性与 $a$ 的取值有关.])
+]
+
+#ezexam.question(label: n => [2010 数三 4])[
+设 $f(x)=ln^10 x,g(x)=x,h(x)=e^(x/10)$，则当 $x$ 充分大时有
+#choices([$g(x)<h(x)<f(x)$.],[$h(x)<g(x)<f(x)$.],[$f(x)<g(x)<h(x)$.],[$g(x)<f(x)<h(x)$.])
+]
+
+#ezexam.question(label: n => [2015 数二 2])[
+函数 $f(x)=lim_(t->0)(1+(sin t)/x)^(x^2/t)$ 在 $(-infinity,+infinity)$ 内
+#choices([连续.], [有可去间断点.], [有跳跃间断点.], [有无穷间断点.])
+]
+
+#ezexam.question(label: n => [2019 数二 9])[
+求 $lim_(x->0)(x+2^x)^(2/x)=$#fillin[].
+]
+
+#ezexam.question(label: n => [2020 数一 9])[
+求 $lim_(x->0)[1/(e^x-1)-1/(ln(1+x))]=$#fillin[].
+]
+
+#ezexam.question(label: n => [2020 数三 1])[
+设 $lim_(x->a)(f(x)-a)/(x-a)=b$，则 $lim_(x->a)(sin f(x)-sin a)/(x-a)=$（　）.
+#choices([$b sin a$.],[$b cos a$.],[$b sin f(a)$.],[$b cos f(a)$.])
+]
+
+#ezexam.question(label: n => [2021 数三 17])[
+已知 $lim_(x->0)[a arctan(1/x)+(1+abs(x))^(1/x)]$ 存在，求 $a$ 的值.
+]
+
+#ezexam.question(label: n => [2022 数二 11、数三 11])[
+求 $lim_(x->0)((1+e^x)/2)^(cot x)=$#fillin[].
+]
+
+#ezexam.question(label: n => [2023 数三 11])[
+求 $lim_(x->infinity)x^2(2-x sin(1/x)-cos(1/x))=$#fillin[].
+]
+
+#ezexam.question(label: n => [2025 数一 11])[
+$lim_(x->0^+) (x^x-1)/(ln x dot ln(1-x))=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2026 数一 12、数二 12])[
+$lim_(x->0) (1/x-ln(1+x)/(x sin x))=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2026 数三 12])[
+$lim_(x->0) 1/x (sqrt(1+x^2)/(sin x)-1/(tan x))=$#fillin(len: 4em)[].
+]

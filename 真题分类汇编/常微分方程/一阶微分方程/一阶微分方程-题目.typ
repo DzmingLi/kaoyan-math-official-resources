@@ -201,3 +201,19 @@ $ f'(x)=g(x),g'(x)=f(x), #text[且] f(0)=0,f(x)+g(x)=2e^x. $
 
 （Ⅱ）若 $f(x)$ 是周期为 $T$ 的函数，证明：方程存在唯一的以 $T$ 为周期的解.
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1997 数二 3（5）])[
+已知 $y_1=x e^x+e^(2x)$、$y_2=x e^x+e^(-x)$、$y_3=x e^x+e^(2x)-e^(-x)$ 是某二阶线性非齐次微分方程的三个解. 求此微分方程.
+]
+
+#ezexam.question(label: n => [2004 数三 19])[
+设级数
+$ x^4/(2 dot 4)+x^6/(2 dot 4 dot 6)+x^8/(2 dot 4 dot 6 dot 8)+dots quad (-infinity<x<+infinity) $
+的和函数为 $S(x)$，求：
+
+（Ⅰ）$S(x)$ 所满足的一阶微分方程；
+
+（Ⅱ）$S(x)$ 的表达式.
+]

@@ -175,3 +175,123 @@ $ y=-frac(m,k)v-frac(m(m g-B rho),k^2) ln(m g-B rho-k v)+C. quad "（4分）" $
 $ y=-frac(m,k)v-frac(m(m g-B rho),k^2) ln frac(m g-B rho-k v,m g-B rho). quad "（6分）" $
 ]
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1995 数三 3（6）])[
+设单位质点在水平面内作直线运动，初速度 $v|_(t=0)=v_0$. 已知阻力与速度成正比（比例常数为1），问 $t$ 为多少时此质点的速度为 $v_0/3$？并求到此时刻该质点所经过的路程.
+#ezexam.solution(show-number: false)[
+由 $v'+v=0$、$v(0)=v_0$ 得 $v=v_0 e^(-t)$. 故 $t=ln 3$，路程为 $integral_0^(ln 3)v_0 e^(-t)dif t=2v_0/3$.
+]
+]
+
+#ezexam.question(label: n => [1999 数一 7、数二 6])[
+为清除井底的污泥，用缆绳将抓斗放入井底，抓起污泥后提出井口（见图）. 已知井深30 m，抓斗自重400 N，缆绳每米重50 N，抓斗抓起的污泥重2000 N，提升速度为3 m/s，在提升过程中，污泥以20 N/s的速率从抓斗缝隙中漏掉. 现将抓起污泥的抓斗提升至井口，问克服重力需作多少焦耳的功？
+
+（说明：①1 N × 1 m = 1 J；m、N、s、J分别表示米、牛顿、秒、焦耳.②抓斗的高度及位于井口上方的缆绳长度忽略不计.）
+#import "@preview/cetz:0.5.2"
+#let well-diagram(axis: false) = cetz.canvas({
+ import cetz.draw: *
+ set-style(stroke:0.6pt)
+ line((-1.3,3),(0,3),(0,0),(0.8,0),(0.8,3),(1.1,3))
+ for y in range(0,16) {let t=y*0.2; line((-0.1,t),(0,t+0.1));line((0.8,t),(0.9,t+0.1))}
+ circle((-0.9,3.45),radius:0.22);circle((0.1,3.45),radius:0.22)
+ line((-1.08,3),(-0.9,3.45),(-0.72,3));line((-0.25,3),(0.1,3.45))
+ line((-0.9,3.67),(0.1,3.67));line((0.32,3.45),(0.32,1.65))
+ line((0.16,1.65),(0.48,1.65),(0.58,1.35),(0.06,1.35),close:true)
+ for x in (0.22,0.32,0.42) {line((x,1.48),(x,0.95),stroke:(dash:"dashed"))}
+ if axis {
+  line((1.45,0),(1.45,3.6),mark:(end:">"));content((1.52,3.75),$x$)
+  for (y,t) in ((0,[$0$]),(1.5,[$x$]),(1.75,[$x+dif x$]),(3,[$30$])) {
+   line((1.4,y),(1.5,y));content((1.8,y),t)
+  }
+ }
+})
+#well-diagram()
+#ezexam.solution(show-number: false)[
+作 $x$ 轴如图所示，将抓起污泥的抓斗提升至井口需作功 $w=w_1+w_2+w_3$，其中 $w_1$ 是克服抓斗自重所作的功；$w_2$ 是克服缆绳重力所作的功；$w_3$ 为提出污泥所作的功.
+#well-diagram(axis: true)
+由题意知
+$ w_1=400times 30=12000. quad "（1分）" $
+将抓斗由 $x$ 处提升到 $x+dif x$ 处，克服缆绳重力所作的功为 $dif w_2=50(30-x)dif x$，从而
+$ w_2=integral_0^30 50(30-x)dif x=22500. quad "（3分）" $
+在时间间隔 $[t,t+dif t]$ 内提升污泥需作功为 $dif w_3=3(2000-20t)dif t$，将污泥从井底提升至井口共需时间 $frac(30,3)=10$，所以
+$ w_3=integral_0^10 3(2000-20t)dif t=57000. quad "（5分）" $
+因此，共需作功
+$ w=12000+22500+57000=91500 quad ("J"). quad "（6分）" $
+]
+]
+
+#ezexam.question(label: n => [2000 数二 7])[
+某湖泊的水量为 $V$，每年排入湖泊内含污染物 $A$ 的污水量为 $frac(V,6)$，流入湖泊内不含 $A$ 的水量为 $frac(V,6)$，流出湖泊的水量为 $frac(V,3)$. 已知1999年底湖中 $A$ 的含量为 $5m_0$，超过国家规定指标. 为了治理污染，从2000年初起，限定排入湖泊中含 $A$ 污水的浓度不超过 $frac(m_0,V)$. 问至多需经过多少年，湖泊中污染物 $A$ 的含量降至 $m_0$ 以内？（注：设湖水中 $A$ 的浓度是均匀的.）
+#ezexam.solution(show-number: false)[
+设从2000年初（令此时 $t=0$）开始，第 $t$ 年湖泊中污染物 $A$ 的总量为 $m$，浓度为 $frac(m,V)$，则在时间间隔 $[t,t+dif t]$ 内，排入湖泊中 $A$ 的量为 $frac(m_0,V)dot frac(V,6)dif t=frac(m_0,6)dif t$，流出湖泊的水中 $A$ 的量为 $frac(m,V)dot frac(V,3)dif t=frac(m,3)dif t$，因而在此时间间隔内湖泊中污染物 $A$ 的改变量
+$ dif m=(frac(m_0,6)-frac(m,3))dif t. quad "（3分）" $
+由分离变量法解得
+$ m=frac(m_0,2)-C e^(-t/3), $
+代入初始条件
+$ m|_(t=0)=5m_0,quad "得" C=-frac(9,2)m_0. $
+于是
+$ m=frac(m_0,2)(1+9e^(-t/3)). quad "（6分）" $
+令 $m=m_0$，得 $t=6ln 3$，
+
+即至多需经过 $6ln 3$ 年，湖泊中污染物 $A$ 的含量降至 $m_0$ 以内. （7分）
+]
+]
+
+#ezexam.question(label: n => [2001 数一 8])[
+设有一高度为 $h(t)$（$t$ 为时间）的雪堆在融化过程中，其侧面满足方程 $z=h(t)-(2(x^2+y^2))/h(t)$（设长度单位为厘米，时间单位为小时），已知体积减少的速率与侧面积成正比（比例系数0.9），问高度为130（厘米）的雪堆全部融化需多少小时？
+#ezexam.solution(show-number: false)[
+*解* 记 $V$ 为雪堆体积，$S$ 为雪堆的侧面积，则
+$ V &= integral_0^(h(t)) dif z integral.double_(x^2+y^2 <= 1/2 [h^2(t)-h(t)z]) dif x dif y \
+&= integral_0^(h(t)) 1/2 pi [h^2(t)-h(t)z] dif z=pi/4 h^3(t), \
+S &= integral.double_(x^2+y^2 <= h^2(t)/2) sqrt(1+(z'_x)^2+(z'_y)^2) dif x dif y \
+&= integral.double_(x^2+y^2 <= h^2(t)/2) sqrt(1+(16(x^2+y^2))/h^2(t)) dif x dif y \
+&= (2pi)/h(t) integral_0^(h(t)/sqrt(2)) [h^2(t)+16r^2]^(1/2) r dif r=(13pi h^2(t))/12. $
+由题意知 $(dif V)/(dif t)=-0.9S$，所以 $(dif h(t))/(dif t)=-13/10$，因此 $h(t)=-13/10 t+C$. 由 $h(0)=130$ 得 $h(t)=-13/10 t+130$. 令 $h(t)->0$ 得 $t=100$（小时）. 因此高度为130厘米的雪堆全部融化所需时间为100小时.
+]
+]
+
+#ezexam.question(label: n => [2001 数二 9])[
+一个半球体状的雪堆，其体积融化的速率与半球面面积 $S$ 成正比，比例常数 $K>0$. 假设在融化过程中雪堆始终保持半球体状，已知半径为 $r_0$ 的雪堆在开始融化的3小时内，融化了其体积的 $7/8$，问雪堆全部融化需要多少小时？
+#ezexam.solution(show-number: false)[
+*解法1* 设雪堆在时刻 $t$ 的体积 $V=2/3 pi r^3$，侧面积 $S=2pi r^2$，由题设知
+$ (dif V)/(dif t)=2pi r^2 (dif r)/(dif t)=-K S=-2pi K r^2, $
+于是 $(dif r)/(dif t)=-K$，积分得 $r=-K t+C$，由 $r|_(t=0)=r_0$，有 $r=r_0-K t$. 又 $V|_(t=3)=1/8 V|_(t=0)$，即 $2/3 pi (r_0-3K)^3=1/8 dot 2/3 pi r_0^3$，这样 $K=1/6 r_0$，从而 $r=r_0-1/6 r_0 t$. 因雪堆全部融化时 $r=0$，故得 $t=6$，即雪堆全部融化需6小时.
+
+*解法2* 设雪堆在时刻 $t$ 的体积 $V=2/3 pi r^3$，侧面积 $S=2pi r^2$，从而 $S=root(3,18pi V^2)$. 由题设知 $(dif V)/(dif t)=-K S=-root(3,18pi V^2)K$，即
+$ (dif V)/root(3,V^2)=-root(3,18pi)K dif t. $
+积分得 $3root(3,V)=-root(3,18pi)K t+C$. 设 $V|_(t=0)=V_0$，得 $C=3root(3,V_0)$，故有 $3root(3,V)=3root(3,V_0)-root(3,18pi)K t$. 又由 $V|_(t=3)=1/8 V_0$ 得 $3/2 root(3,V_0)=3root(3,V_0)-3root(3,18pi)K$，从而 $K=root(3,V_0)/(2root(3,18pi))$，故 $3root(3,V)=3root(3,V_0)-1/2 root(3,V_0)t$. 令 $V=0$，得 $t=6$，即雪堆全部融化需6小时.
+]
+]
+
+#ezexam.question(label: n => [2004 数一 16、数二 20])[
+某种飞机在机场降落时，为了减少滑行距离，在触地的瞬间，飞机尾部张开减速伞，以增大阻力，使飞机迅速减速并停下. 现有一质量为9000 kg的飞机，着陆时的水平速度为700 km/h. 经测试，减速伞打开后，飞机所受的总阻力与飞机的速度成正比（比例系数为 $k=6.0 times 10^6$）. 问从着陆点算起，飞机滑行的最长距离是多少？
+
+注　kg表示千克，km/h表示千米/小时.
+#ezexam.solution(show-number: false)[
+解　由题设，飞机的质量 $m=9000$ kg，着陆时的速度 $v_0=700$ km/h. 从飞机接触跑道开始计时，设 $t$ 时刻飞机的滑行距离为 $x(t)$，速度为 $v(t)$. 法1　根据牛顿第二定律，得 $m (dif v)/(dif t)=-k v$，又
+$ (dif v)/(dif t)=(dif v)/(dif x) dot (dif x)/(dif t)=v (dif v)/(dif x), $
+由以上二式得 $dif x=-m/k dif v$. 积分得 $x(t)=-m/k v+C$. 由于 $v(0)=v_0,x(0)=0$，故得 $C=m/k v_0$，从而
+$ x(t)=m/k(v_0-v(t)). $
+当 $v(t)->0$ 时，
+$ x(t)->(m v_0)/k=(9000 times 700)/(6.0 times 10^6) ("km")=1.05 ("km"). $
+所以，飞机滑行的最长距离为1.05 km. 法2　根据牛顿第二定律，得 $m (dif v)/(dif t)=-k v$，所以
+$ (dif v)/v=-k/m dif t. $
+两端积分得通解 $v=C e^(-k/m t)$，代入初始条件 $v|_(t=0)=v_0$，解得 $C=v_0$，故 $v(t)=v_0 e^(-k/m t)$. 飞机滑行的最长距离为
+$ x=integral_0^(+infinity) v(t) dif t=lr(- (m v_0)/k e^(-k/m t))|_0^(+infinity)=(m v_0)/k=1.05 ("km"). $
+
+法3　根据牛顿第二定律，得
+$ m (dif^2 x)/(dif t^2)=-k (dif x)/(dif t),quad (dif^2 x)/(dif t^2)+k/m (dif x)/(dif t)=0, $
+其特征方程为 $r^2+k/m r=0$，解之得 $r_1=0,r_2=-k/m$，故
+$ x=C_1+C_2 e^(-k/m t). $
+由 $x|_(t=0)=0,v|_(t=0)=lr((dif x)/(dif t))|_(t=0)=lr(- (k C_2)/m e^(-k/m t))|_(t=0)=v_0$，得 $C_1=-C_2=(m v_0)/k$. 于是 $x(t)=(m v_0)/k (1-e^(-k/m t))$. 当 $t->+infinity$ 时，$x(t)->(m v_0)/k=1.05 ("km")$. 所以，飞机滑行的最长距离为1.05 km.
+]
+]
+
+#ezexam.question(label: n => [2015 数二 20])[
+已知高温物体置于低温介质中，任一时刻该物体温度对时间的变化率与该时刻物体和介质的温差成正比. 现将一初始温度为 120 ℃ 的物体在 20 ℃ 恒温介质中冷却，30 min 后该物体温度降至 30 ℃. 若要将该物体的温度继续降至 21 ℃，还需冷却多长时间？
+#ezexam.solution(show-number: false)[
+设该物体在 $t$ 时刻的温度为 $T(t)$（℃），由题意得 $dif T/dif t=-k(T-20)$，其中 $k$ 为比例系数，$k>0$. 解得 $T=C e^(-k t)+20$. 将初始条件 $T(0)=120$ 代入上式，解得 $C=100$. 故 $T=100e^(-k t)+20$. 将 $t=30,T=30$ 代入上式得 $k=(ln 10)/30$. 所以 $T=100e^(-(ln 10)/30 t)+20$. 令 $T=21$，得 $t=60$. 因此要降至 21 ℃，还需 $60-30=30$（min）.
+]
+]

@@ -92,3 +92,9 @@ $ lim_(x->infinity) ((x+c)/(x-c))^x=lim_(x->infinity) [f(x)-f(x-1)], $
 若 $lim_(x->0) (e^x+a x^2+b x)^(1/x^2)=1$，则（　）.
 #choices([$a=1/2,b=-1$], [$a=-1/2,b=-1$], [$a=1/2,b=1$], [$a=-1/2,b=1$])
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [2024 数一 11])[
+若 $lim_(x->0) ((1+a x^2)^(sin x)-1)/x^3=6$，则 $a=$#fillin(len: 4em)[].
+]

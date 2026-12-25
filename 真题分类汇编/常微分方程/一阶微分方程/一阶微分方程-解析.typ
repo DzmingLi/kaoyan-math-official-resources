@@ -418,3 +418,33 @@ $ y(x+T)-y(x)=e^(-x)[(1/e^T-1)C+1/e^T integral_0^T e^t f(t) dif t]. $
 所以，当且仅当 $C=1/(e^T-1) integral_0^T e^t f(t) dif t$ 时，$y(x+T)-y(x)=0$. 故方程存在唯一的以 $T$ 为周期的解.
 ]
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1997 数二 3（5）])[
+已知 $y_1=x e^x+e^(2x)$、$y_2=x e^x+e^(-x)$、$y_3=x e^x+e^(2x)-e^(-x)$ 是某二阶线性非齐次微分方程的三个解. 求此微分方程.
+#ezexam.solution(show-number: false)[
+解的差表明 $e^(2x)$、$e^(-x)$ 是对应齐次方程的两个线性无关解，故左端为 $y''-y'-2y$.$x e^x$ 是一个特解，代入左端得 $(1-2x)e^x$. 所以方程为 $y''-y'-2y=(1-2x)e^x$.
+]
+]
+
+#ezexam.question(label: n => [2004 数三 19])[
+设级数
+$ x^4/(2 dot 4)+x^6/(2 dot 4 dot 6)+x^8/(2 dot 4 dot 6 dot 8)+dots quad (-infinity<x<+infinity) $
+的和函数为 $S(x)$，求：
+
+（Ⅰ）$S(x)$ 所满足的一阶微分方程；
+
+（Ⅱ）$S(x)$ 的表达式.
+#ezexam.solution(show-number: false)[
+解　（Ⅰ）$S(x)=x^4/(2 dot 4)+x^6/(2 dot 4 dot 6)+x^8/(2 dot 4 dot 6 dot 8)+dots$，易见 $S(0)=0$，
+$ S'(x)&=x^3/2+x^5/(2 dot 4)+x^7/(2 dot 4 dot 6)+dots \
+&=x(x^2/2+x^4/(2 dot 4)+x^6/(2 dot 4 dot 6)+dots) \
+&=x[x^2/2+S(x)], $
+因此 $S(x)$ 是初值问题 $y'=x y+x^3/2,y(0)=0$ 的解.
+
+（Ⅱ）方程 $y'=x y+x^3/2$ 的通解为
+$ y=e^(integral x dif x)(integral x^3/2 e^(-integral x dif x)dif x+C)=-x^2/2-1+C e^(x^2/2). $
+由初始条件 $y(0)=0$，求得 $C=1$，故 $y=-x^2/2+e^(x^2/2)-1$，因此和函数 $S(x)=-x^2/2+e^(x^2/2)-1$.
+]
+]

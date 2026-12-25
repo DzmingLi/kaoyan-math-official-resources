@@ -584,3 +584,87 @@ $ =-64 integral_(pi/6)^(pi/2) (cos^2 theta-cos^4 theta) dif(cos theta) $
 $ =-64(1/3 cos^3 theta-1/5 cos^5 theta)|_(pi/6)^(pi/2)=(22sqrt(3))/5. $
 ]
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1997 数二 3（4）])[
+求微分方程 $(3x^2+2x y-y^2)dif x+(x^2-2x y)dif y=0$ 的通解.
+#ezexam.solution(show-number: false)[
+该式是全微分：$dif(x^3+x^2 y-x y^2)=0$. 因此通解为 $x^3+x^2 y-x y^2=C$.
+]
+]
+
+#ezexam.question(label: n => [1999 数二 5])[
+求初值问题 $cases((y+sqrt(x^2+y^2))dif x-x dif y=0 quad (x>0),y|_(x=1)=0)$ 的解.
+#ezexam.solution(show-number: false)[
+原方程可化为 $frac(dif y,dif x)=frac(y+sqrt(x^2+y^2),x)$，令 $y=x u$，得
+$ u+x frac(dif u,dif x)=u+sqrt(1+u^2), quad "（3分）" $
+即 $frac(dif u,sqrt(1+u^2))=frac(dif x,x)$. 解得
+$ ln(u+sqrt(1+u^2))=ln(C x), quad "（5分）" $
+其中 $C>0$ 为任意常数，从而 $u+sqrt(1+u^2)=C x$，即 $frac(y,x)+sqrt(1+frac(y^2,x^2))=C x$，亦即
+$ y+sqrt(x^2+y^2)=C x^2. quad "（6分）" $
+将 $y|_(x=1)=0$ 代入，得 $C=1$，故初值问题的解为 $y+sqrt(x^2+y^2)=x^2$，化简得
+$ y=frac(1,2)x^2-frac(1,2). quad "（7分）" $
+注：不化简不扣分.
+]
+]
+
+#ezexam.question(label: n => [2001 数二 5])[
+设 $rho=rho(x)$ 是抛物线 $y=sqrt(x)$ 上任一点 $M(x,y) (x>=1)$ 处的曲率半径，$s=s(x)$ 是该抛物线上介于点 $A(1,1)$ 与 $M$ 之间的弧长，计算 $3rho (dif^2 rho)/(dif s^2)-((dif rho)/(dif s))^2$ 的值.（在直角坐标系下曲率公式为 $K=|y''|/(1+y'^2)^(3/2)$）
+#ezexam.solution(show-number: false)[
+*解* $y'=1/(2sqrt(x))$，$y''=-1/(4sqrt(x^3))$，抛物线在点 $M(x,y)$ 处的曲率半径
+$ rho=rho(x)=1/K=(1+y'^2)^(3/2)/|y''|=1/2 (4x+1)^(3/2). $
+抛物线上 $overparen(A M)$ 的弧长
+$ s=s(x)=integral_1^x sqrt(1+y'^2) dif x=integral_1^x sqrt(1+1/(4x)) dif x. $
+故
+$ (dif rho)/(dif s)&=frac((dif rho)/(dif x),(dif s)/(dif x))=(1/2 dot 3/2 (4x+1)^(1/2) dot 4)/sqrt(1+1/(4x))=6sqrt(x), \
+(dif^2 rho)/(dif s^2)&=(dif)/(dif x)((dif rho)/(dif s))dot frac(1,(dif s)/(dif x))=6/(2sqrt(x))dot 1/sqrt(1+1/(4x))=6/sqrt(4x+1). $
+因此
+$ 3rho (dif^2 rho)/(dif s^2)-((dif rho)/(dif s))^2=3dot 1/2 (4x+1)^(3/2) dot 6/sqrt(4x+1)-36x=9. $
+]
+]
+
+#ezexam.question(label: n => [2002 数一 7、数三 7])[
+（1）验证函数 $y(x)=1+x^3/(3!)+x^6/(6!)+x^9/(9!)+dots+x^(3n)/((3n)!)+dots (-infinity<x<+infinity)$ 满足微分方程 $y''+y'+y=e^x$；
+
+（2）利用（1）的结果求幂级数 $sum_(n=0)^infinity x^(3n)/((3n)!)$ 的和函数.
+#ezexam.solution(show-number: false)[
+*解* （1）因为
+$ y(x)=1+x^3/(3!)+x^6/(6!)+x^9/(9!)+dots+x^(3n)/((3n)!)+dots, \
+y'(x)=x^2/(2!)+x^5/(5!)+x^8/(8!)+dots+x^(3n-1)/((3n-1)!)+dots, \
+y''(x)=x+x^4/(4!)+x^7/(7!)+dots+x^(3n-2)/((3n-2)!)+dots, $
+所以 $y''+y'+y=e^x$.
+
+（2）与 $y''+y'+y=e^x$ 相应的齐次微分方程为 $y''+y'+y=0$，其特征方程为 $lambda^2+lambda+1=0$，特征根为 $lambda_(1,2)=-1/2 plus.minus sqrt(3)/2 i$. 因此齐次微分方程的通解为
+$ Y=e^(-x/2)[C_1 cos(sqrt(3)/2 x)+C_2 sin(sqrt(3)/2 x)]. $
+设非齐次微分方程的特解为 $y^*=A e^x$，将 $y^*$ 代入方程 $y''+y'+y=e^x$ 得 $A=1/3$，于是 $y^*=1/3 e^x$，方程通解为
+$ y=Y+y^*=e^(-x/2)[C_1 cos(sqrt(3)/2 x)+C_2 sin(sqrt(3)/2 x)]+1/3 e^x. $
+当 $x=0$ 时，有
+$ cases(y(0)=1=C_1+1/3,y'(0)=0=-1/2 C_1+sqrt(3)/2 C_2+1/3); $
+由此，得 $C_1=2/3,C_2=0$. 于是幂级数 $sum_(n=0)^infinity x^(3n)/((3n)!)$ 的和函数为
+$ y(x)=2/3 e^(-x/2)cos(sqrt(3)/2 x)+1/3 e^x quad (-infinity<x<+infinity). $
+]
+]
+
+#ezexam.question(label: n => [2021 数三 20])[
+设 $n$ 为正整数，$y=y_n(x)$ 是微分方程 $x y'-(n+1)y=0$ 满足条件 $y_n(1)=1/(n(n+1))$ 的解.
+
+（1）求 $y_n(x)$；
+
+（2）求级数 $sum_(n=1)^infinity y_n(x)$ 的收敛域及和函数.
+#ezexam.solution(show-number: false)[
+（1）分离变量得 $dif y/y=(n+1)dif x/x$，故 $y=C x^(n+1)$. 由初值条件得 $y_n(x)=x^(n+1)/(n(n+1))$.
+
+（2）比值法得收敛半径为1，两端点的级数均收敛，所以收敛域为 $[-1,1]$. 在 $-1<=x<1$ 上，利用 $sum_(n=1)^infinity x^n/n=-ln(1-x)$，积分得
+$ S(x)=-integral_0^x ln(1-t)dif t=x+(1-x)ln(1-x). $
+在 $x=1$ 时，$S(1)=sum_(n=1)^infinity 1/(n(n+1))=1$. 因而和函数为
+$ S(x)=cases(x+(1-x)ln(1-x) & -1<=x<1,1 & x=1). $
+]
+]
+
+#ezexam.question(label: n => [2022 数二 12])[
+已知函数 $y=y(x)$ 由方程 $x^2+x y+y^3=3$ 确定，则 $y''(1)=$#fillin[].
+#ezexam.solution(show-number: false)[
+$-31/32$. 分析　本题考查隐函数求导. 解　方程给出 $y(1)+y(1)^3=2$，所以 $y(1)=1$. 求导得 $2x+y+x y'+3y^2 y'=0$，代入得 $y'(1)=-3/4$. 再次求导得 $2+2y'+(x+3y^2)y''+6y(y')^2=0$，代入初值得 $y''(1)=-31/32$. 典型错误　二阶求导出错；代数方程计算错误.
+]
+]

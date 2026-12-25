@@ -58,3 +58,8 @@ $ S(x)=frac(a_0,2)+sum_(n=1)^infinity a_n cos n pi x, quad -infinity<x<+infinity
 #choices([$3/4$.],[$1/4$.],[$-1/4$.],[$-3/4$.])
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [2025 数一 12])[
+已知函数 $f(x)=cases(0&0<=x<1/2,x^2&1/2<=x<=1)$ 的傅里叶级数为 $sum_(n=1)^infinity b_n sin n pi x$，$S(x)$ 为 $sum_(n=1)^infinity b_n sin n pi x$ 的和函数，则 $S(-7/2)=$#fillin(len: 4em)[].
+]

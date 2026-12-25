@@ -144,3 +144,25 @@ $5 dot 2^(n-1)$.
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1999 数二 1（2）])[
+设函数 $y=y(x)$ 由方程 $ln(x^2+y)=x^3 y+sin x$ 确定，则 $frac(dif y,dif x)|_(x=0)=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+1.
+]
+]
+
+#ezexam.question(label: n => [1999 数四 1（2）])[
+设 $f(x,y,z)=e^x y z^2$，其中 $z=z(x,y)$ 是由 $x+y+z+x y z=0$ 确定的隐函数，则 $f'_x (0,1,-1)=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+1.
+]
+]
+
+#ezexam.question(label: n => [2000 数二 1（2）])[
+设函数 $y=y(x)$ 由方程 $2^(x y)=x+y$ 所确定，则 $dif y|_(x=0)=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$(ln 2-1)dif x$.
+]
+]

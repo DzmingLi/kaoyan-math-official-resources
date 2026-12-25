@@ -211,3 +211,24 @@ $integral e^x arcsin sqrt(1-e^(2x)) dif x=$\_\_\_\_\_\_.
 #choices([$F(x)=cases((x-1)^2 & x<1,x(ln x-1) & x>=1)$.], [$F(x)=cases((x-1)^2 & x<1,x(ln x+1)-1 & x>=1)$.], [$F(x)=cases((x-1)^2 & x<1,x(ln x+1)+1 & x>=1)$.], [$F(x)=cases((x-1)^2 & x<1,x(ln x-1)+1 & x>=1)$.])
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1990 数二 2（2）])[
+设函数 $f(x)$ 在 $(-infinity,+infinity)$ 上连续，则 $dif[integral f(x)dif x]$ 等于（　）.
+#choices([$f(x)$],[$f(x)dif x$],[$f(x)+C$],[$f'(x)dif x$])
+]
+
+#ezexam.question(label: n => [1999 数四 6])[
+设 $F(x)$ 为 $f(x)$ 的原函数，且当 $x>=0$ 时，
+$ f(x)F(x)=frac(x e^x,2(1+x)^2). $
+已知 $F(0)=1$，$F(x)>0$，试求 $f(x)$.
+]
+
+#ezexam.question(label: n => [2019 数二 16])[
+求不定积分 $integral (3x+6)/((x-1)^2(x^2+x+1))dif x$.
+]
+
+#ezexam.question(label: n => [2023 数二 2、数三 2])[
+函数 $f(x)=cases(1/sqrt(1+x^2) & x<=0,(x+1)cos x & x>0)$ 的一个原函数为（　）.
+#choices([$F(x)=cases(ln(sqrt(1+x^2)-x) & x<=0,(x+1)cos x-sin x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)-x)+1 & x<=0,(x+1)cos x-sin x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)+x) & x<=0,(x+1)sin x+cos x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)+x)+1 & x<=0,(x+1)sin x+cos x & x>0)$.])
+]

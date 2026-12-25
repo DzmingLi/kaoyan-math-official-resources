@@ -192,3 +192,47 @@
 设函数 $f(x)=integral_0^1 abs(t^2-x^2) dif t$（$x>0$），求 $f'(x)$，并求 $f(x)$ 的最小值.
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1993 数五 7])[
+运用导数的知识作函数 $y=(x+6)e^(1/x)$ 的图形.
+]
+
+#ezexam.question(label: n => [1995 数四 1（1）])[
+设 $f(x)=(1-x)/(1+x)$，则 $f^(n)(x)=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2005 数二 1])[
+设 $y=(1+sin x)^x$，则 $dif y|_(x=pi)=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2007 数一 5、数二 6])[
+设函数 $f(x)$ 在 $(0,+infinity)$ 内具有二阶导数，且 $f''(x)>0$，令 $u_n=f(n) (n=1,2,dots)$，则下列结论正确的是
+#choices([若 $u_1>u_2$，则 ${u_n}$ 必收敛.],[若 $u_1>u_2$，则 ${u_n}$ 必发散.],[若 $u_1<u_2$，则 ${u_n}$ 必收敛.],[若 $u_1<u_2$，则 ${u_n}$ 必发散.])
+]
+
+#ezexam.question(label: n => [2008 数三 3])[
+已知 $f(x,y)=e^(sqrt(x^2+y^4))$，则（　）.
+#choices([$f'_x(0,0),f'_y(0,0)$ 都存在], [$f'_x(0,0)$ 不存在，$f'_y(0,0)$ 存在], [$f'_x(0,0)$ 存在，$f'_y(0,0)$ 不存在], [$f'_x(0,0),f'_y(0,0)$ 都不存在])
+]
+
+#ezexam.question(label: n => [2017 数一 9])[
+已知函数 $f(x)=1/(1+x^2)$，则 $f^((3))(0)=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2020 数二 4])[
+已知函数 $f(x)=x^2 ln(1-x)$，当 $n>=3$ 时，$f^((n))(0)=$（　）.
+#choices([$-n!/(n-2)$.],[$n!/(n-2)$.],[$-(n-2)!/n$.],[$(n-2)!/n$.])
+]
+
+#ezexam.question(label: n => [2022 数三 13])[
+已知函数 $f(x)=e^(sin x)+e^(-sin x)$，则 $f^((3))(2pi)=$#fillin[].
+]
+
+#ezexam.question(label: n => [2022 数二 17])[
+已知函数 $f(x)$ 在 $x=1$ 处可导，且 $lim_(x->0)(f(e^(x^2))-3f(1+sin^2 x))/x^2=2$，求 $f'(1)$.
+]
+
+#ezexam.question(label: n => [2024 数二 14])[
+已知函数 $f(x)=x^2(e^x+1)$，则 $f^((5))(1)=$#fillin(len: 4em)[].
+]

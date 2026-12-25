@@ -33,3 +33,20 @@
 #ezexam.question(label: n => [2021 数三 14])[
 差分方程 $Delta y_t=t$ 的通解为 $y_t=$#fillin[].
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1998 数一 2（3）])[
+已知函数 $y=y(x)$ 在任意点 $x$ 处的增量 $Delta y=frac(y Delta x,1+x^2)+alpha$，且当 $Delta x->0$ 时，$alpha$ 是 $Delta x$ 的高阶无穷小，$y(0)=pi$，则 $y(1)$ 等于（　）.
+#choices[$2pi$.][$pi$.][$e^(pi/4)$.][$pi e^(pi/4)$.]
+]
+
+#ezexam.question(label: n => [1998 数二 2（3）])[
+已知函数 $y=y(x)$ 在任意点 $x$ 处的增量 $Delta y=frac(y Delta x,1+x^2)+alpha$，其中 $alpha$ 是比 $Delta x$（$Delta x -> 0$）高阶的无穷小，且 $y(0)=pi$，则 $y(1)=$（　）.
+#choices[$pi e^(frac(pi,4))$.][$2pi$.][$pi$.][$e^(frac(pi,4))$.]
+]
+
+#ezexam.question(label: n => [2002 数二 2（1）])[
+设函数 $f(u)$ 可导，$y=f(x^2)$ 在 $x=-1$ 处取得增量 $Delta x=-0.1$ 时，对应的函数增量 $Delta y$ 的线性主部为 $0.1$，则 $f'(1)=$（　）.
+#choices[$-1$.][$0.1$.][1.][$0.5$.]
+]

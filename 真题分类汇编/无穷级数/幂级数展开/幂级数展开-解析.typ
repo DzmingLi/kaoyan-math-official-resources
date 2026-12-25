@@ -152,3 +152,43 @@ $ 1/(x^2-3x-4)=-1/5 sum_(n=0)^infinity [1/3^(n+1)+(-1)^n/2^(n+1)](x-1)^n,quad x 
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [2001 数二 10])[
+设 $f(x)$ 在区间 $[-a,a] (a>0)$ 上具有二阶连续导数，$f(0)=0$，
+
+（1）写出 $f(x)$ 的带拉格朗日余项的一阶麦克劳林公式；
+
+（2）证明在 $[-a,a]$ 上至少存在一点 $eta$，使
+$ a^3 f''(eta)=3integral_(-a)^a f(x) dif x. $
+#ezexam.solution(show-number: false)[
+*解* （1）对任意 $x in [-a,a]$，$f(x)=f(0)+f'(0)x+f''(xi)/(2!)x^2=f'(0)x+f''(xi)/(2!)x^2$，其中 $xi$ 在0与 $x$ 之间.
+
+（2）
+$ integral_(-a)^a f(x) dif x &= integral_(-a)^a f'(0)x dif x+integral_(-a)^a x^2/(2!) f''(xi) dif x \
+&= 1/2 integral_(-a)^a x^2 f''(xi) dif x. $
+因为 $f''(x)$ 在 $[-a,a]$ 上连续，故对任意的 $x in [-a,a]$，有 $m<=f''(x)<=M$，其中 $M,m$ 分别为 $f''(x)$ 在 $[-a,a]$ 上的最大、最小值，所以有
+$ m integral_0^a x^2 dif x<=integral_(-a)^a f(x) dif x=1/2 integral_(-a)^a x^2 f''(xi) dif x<=M integral_0^a x^2 dif x, $
+即 $m<=3/a^3 integral_(-a)^a f(x) dif x<=M$. 因而由 $f''(x)$ 的连续性知，至少存在一点 $eta in [-a,a]$，使
+$ f''(eta)=3/a^3 integral_(-a)^a f(x) dif x, $
+即 $a^3 f''(eta)=3integral_(-a)^a f(x) dif x$. 注：如用第二积分中值定理证明，本题得分不超过6分.
+]
+]
+
+#ezexam.question(label: n => [2003 数二 1（3）])[
+$y=2^x$ 的麦克劳林公式中 $x^n$ 项的系数是#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$(ln 2)^n/(n!)$.
+]
+]
+
+#ezexam.question(label: n => [2026 数三 17])[
+已知函数 $f(x)$ 满足 $f(x)=1/(2-x)^2-integral_0^1 f(x) dif x$，将 $f(x)$ 展开成 $x$ 的幂级数.
+#ezexam.solution(show-number: false)[
+解　对 $f(x)=1/(2-x)^2-integral_0^1 f(x) dif x$ 两边从0到1积分，得
+$ integral_0^1 f(x) dif x=integral_0^1 1/(2-x)^2 dif x-integral_0^1 f(x) dif x. $
+因为 $integral_0^1 1/(2-x)^2 dif x=1/2$，所以 $integral_0^1 f(x) dif x=1/4$，$f(x)=1/(2-x)^2-1/4$. 因为 $1/(2-x)=1/2 dot 1/(1-x/2)=1/2 sum_(n=0)^infinity (x/2)^n=sum_(n=0)^infinity x^n/2^(n+1)$（$x in (-2,2)$），所以
+$ 1/(2-x)^2=(1/(2-x))'=sum_(n=1)^infinity (n x^(n-1))/2^(n+1). $
+因此 $f(x)=1/(2-x)^2-1/4=sum_(n=1)^infinity ((n+1)x^n)/2^(n+2)$，$x in (-2,2)$.
+]
+]

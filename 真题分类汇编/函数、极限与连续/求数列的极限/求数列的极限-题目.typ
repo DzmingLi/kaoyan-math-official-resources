@@ -182,3 +182,66 @@ $lim_(n->infinity)sum_(i=1)^n sum_(j=1)^n n/((n+i)(n^2+j^2))=$
 （Ⅲ）是否存在实数 $a$，使得对任何 $epsilon>0$，都有 $lim_(n->infinity)P{|hat(theta)_n-a|>=epsilon}=0$？
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1998 数三 2（2）、数四 2（2）])[
+设函数 $f(x)=lim_(n -> infinity) frac(1+x,1+x^(2n))$，讨论函数 $f(x)$ 的间断点，其结论为（　）.
+#choices[不存在间断点.][存在间断点 $x=1$.][存在间断点 $x=0$.][存在间断点 $x=-1$.]
+]
+
+#ezexam.question(label: n => [1999 数二 2（4）])[
+“对任意给定的 $epsilon in (0,1)$，总存在正整数 $N$，当 $n>=N$ 时，恒有 $|x_n-a|<=2epsilon$”是数列 $ {x_n} $ 收敛于 $a$ 的（　）.
+#choices[充分条件但非必要条件.][必要条件但非充分条件.][充分必要条件.][既非充分条件又非必要条件.]
+]
+
+#ezexam.question(label: n => [2003 数一 2（2）、数二 2（1）])[
+设 $ {a_n},{b_n},{c_n} $ 均为非负数列，且 $lim_(n->infinity) a_n=0,lim_(n->infinity) b_n=1,lim_(n->infinity) c_n=infinity$，则必有（　）.
+#choices[$a_n<b_n$ 对任意 $n$ 成立.][$b_n<c_n$ 对任意 $n$ 成立.][极限 $lim_(n->infinity) a_n c_n$ 不存在.][极限 $lim_(n->infinity) b_n c_n$ 不存在.]
+]
+
+#ezexam.question(label: n => [2004 数二 1])[
+设 $f(x)=lim_(n->infinity) ((n-1)x)/(n x^2+1)$，则 $f(x)$ 的间断点为 $x=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2012 数二 3])[
+设 $a_n>0 (n=1,2,dots),S_n=a_1+a_2+dots+a_n$，则数列 ${S_n}$ 有界是数列 ${a_n}$ 收敛的
+#choices([充分必要条件.],[充分非必要条件.],[必要非充分条件.],[既非充分也非必要条件.])
+]
+
+#ezexam.question(label: n => [2014 数三 1])[
+设 $lim_(n->infinity)a_n=a$，且 $a!=0$，则当 $n$ 充分大时有
+#choices([$|a_n|>|a|/2$.],[$|a_n|<|a|/2$.],[$a_n>a-1/n$.],[$a_n<a+1/n$.])
+]
+
+#ezexam.question(label: n => [2015 数三 1])[
+设 $\{x_n\}$ 是数列，下列命题中不正确的是
+#choices([若 $lim_(n->infinity)x_n=a$，则 $lim_(n->infinity)x_(2n)=lim_(n->infinity)x_(2n+1)=a$.], [若 $lim_(n->infinity)x_(2n)=lim_(n->infinity)x_(2n+1)=a$，则 $lim_(n->infinity)x_n=a$.], [若 $lim_(n->infinity)x_n=a$，则 $lim_(n->infinity)x_(3n)=lim_(n->infinity)x_(3n+1)=a$.], [若 $lim_(n->infinity)x_(3n)=lim_(n->infinity)x_(3n+1)=a$，则 $lim_(n->infinity)x_n=a$.])
+]
+
+#ezexam.question(label: n => [2017 数二 3])[
+设数列 $\{x_n\}$ 收敛，则（　）.
+#choices([当 $lim_(n->infinity)sin x_n=0$ 时，$lim_(n->infinity)x_n=0$.],[当 $lim_(n->infinity)(x_n+sqrt(abs(x_n)))=0$ 时，$lim_(n->infinity)x_n=0$.],[当 $lim_(n->infinity)(x_n+x_n^2)=0$ 时，$lim_(n->infinity)x_n=0$.],[当 $lim_(n->infinity)(x_n+sin x_n)=0$ 时，$lim_(n->infinity)x_n=0$.])
+]
+
+#ezexam.question(label: n => [2019 数三 9])[
+求 $lim_(n->infinity)[1/(1 dot 2)+1/(2 dot 3)+dots+1/(n(n+1))]^n=$#fillin[].
+]
+
+#ezexam.question(label: n => [2022 数一 3、数二 6])[
+已知数列 $x_n$，其中 $-pi/2<=x_n<=pi/2$，则（　）.
+#choices([当 $lim cos(sin x_n)$ 存在时，$lim x_n$ 存在.],[当 $lim sin(cos x_n)$ 存在时，$lim x_n$ 存在.],[当 $lim cos(sin x_n)$ 存在时，$lim sin x_n$ 存在，但 $lim x_n$ 不一定存在.],[当 $lim sin(cos x_n)$ 存在时，$lim cos x_n$ 存在，但 $lim x_n$ 不一定存在.])
+]
+
+#ezexam.question(label: n => [2024 数三 1])[
+设函数 $f(x)=lim_(n->infinity) (1+x)/(1+n x^(2n))$，则 $f(x)$（　）.
+#choices([在 $x=1,x=-1$ 处都连续.],[在 $x=1$ 处连续，在 $x=-1$ 处不连续.],[在 $x=1,x=-1$ 处都不连续.],[在 $x=1$ 处不连续，在 $x=-1$ 处连续.])
+]
+
+#ezexam.question(label: n => [2024 数二 4])[
+已知数列 $\{a_n\}$（$a_n!=0$）. 若 $\{a_n\}$ 发散，则（　）.
+#choices([$\{a_n+1/a_n\}$ 发散.],[$\{a_n-1/a_n\}$ 发散.],[$\{e^(a_n)+1/e^(a_n)\}$ 发散.],[$\{e^(a_n)-1/e^(a_n)\}$ 发散.])
+]
+
+#ezexam.question(label: n => [2025 数二 13])[
+$lim_(n->infinity) 1/n^2 [ln(1/n)+2ln(2/n)+dots+(n-1)ln((n-1)/n)]=$#fillin(len: 4em)[].
+]

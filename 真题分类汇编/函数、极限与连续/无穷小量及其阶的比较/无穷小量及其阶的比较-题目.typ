@@ -187,3 +187,50 @@ $ e^x(1+B x+C x^2)=1+A x+o(x^3), $
 设函数 $f(x)=x+a ln(1+x)+b x sin x,g(x)=k x^3$，若 $f(x)$ 与 $g(x)$ 在 $x->0$ 时是等价无穷小，求 $a,b,k$ 的值.
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [2019 数一 1、数二 1、数三 1])[
+当 $x->0$ 时，若 $x-tan x$ 与 $x^k$ 是同阶无穷小量，则 $k=$（　）.
+#choices([$1$.],[$2$.],[$3$.],[$4$.])
+]
+
+#ezexam.question(label: n => [2020 数三 15])[
+已知 $a,b$ 为常数，若 $(1+1/n)^n-e$ 与 $b/n^a$ 在 $n->infinity$ 时是等价无穷小量，求 $a,b$.
+]
+
+#ezexam.question(label: n => [2022 数二 1、数三 1])[
+当 $x->0$ 时，$alpha(x),beta(x)$ 是非零无穷小量，给出以下四个命题：
+
+① 若 $alpha(x)~beta(x)$，则 $alpha^2(x)~beta^2(x)$；
+
+② 若 $alpha^2(x)~beta^2(x)$，则 $alpha(x)~beta(x)$；
+
+③ 若 $alpha(x)~beta(x)$，则 $alpha(x)-beta(x)=o(alpha(x))$；
+
+④ 若 $alpha(x)-beta(x)=o(alpha(x))$，则 $alpha(x)~beta(x)$. 其中所有真命题的序号是（　）.
+#choices([①③.],[①④.],[①③④.],[②③④.])
+]
+
+#ezexam.question(label: n => [2023 数一 11、数二 11])[
+当 $x->0$ 时，函数 $f(x)=a x+b x^2+ln(1+x)$ 与 $g(x)=e^(x^2)-cos x$ 是等价无穷小量，则 $a b=$#fillin[].
+]
+
+#ezexam.question(label: n => [2023 数二 3])[
+已知数列 $x_n,y_n$ 满足：$x_1=y_1=1/2$，$x_(n+1)=sin x_n$，$y_(n+1)=y_n^2$（$n=1,2,dots$），则当 $n->infinity$ 时（　）.
+#choices([$x_n$ 是 $y_n$ 的高阶无穷小.],[$y_n$ 是 $x_n$ 的高阶无穷小.],[$x_n$ 与 $y_n$ 是等价无穷小.],[$x_n$ 与 $y_n$ 是同阶但不等价的无穷小.])
+]
+
+#ezexam.question(label: n => [2025 数三 1])[
+当 $x->0^+$ 时，下列无穷小量中，与 $x$ 等价的是（　）.
+#choices([$e^(-sin x)-1$],[$sqrt(x+1)-cos x$],[$1-cos sqrt(2x)$],[$1-ln(1+x)/x$])
+]
+
+#ezexam.question(label: n => [2025 数二 4])[
+设函数 $f(x),g(x)$ 在 $x=0$ 的某去心邻域内有定义且恒不为零. 若当 $x->0$ 时，$f(x)$ 是 $g(x)$ 的高阶无穷小，则当 $x->0$ 时，（　）.
+#choices([$f(x)+g(x)=o(g(x))$],[$f(x)g(x)=o(f^2(x))$],[$f(x)=o(e^(g(x))-1)$],[$f(x)=o(g^2(x))$])
+]
+
+#ezexam.question(label: n => [2026 数二 1])[
+已知当 $x->0$ 时，$a x^2+b x+arcsin x$ 与 $root(3,1+x^2)-1$ 是等价无穷小，则（　）.
+#choices([$a=1/3,b=-1$.],[$a=1/3,b=1$.],[$a=2/3,b=-1$.],[$a=2/3,b=1$.])
+]

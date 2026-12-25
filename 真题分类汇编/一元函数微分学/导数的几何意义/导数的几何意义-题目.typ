@@ -339,3 +339,224 @@ $f(x)=1/3 x^3+1/2 x^2+6x+1$ 的图形在点 $(0,1)$ 的切线与 $x$ 轴交点�
 设函数 $f(x)$ 在定义域 $I$ 上的导数大于零. 若对任意的 $x_0 in I$，曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线与直线 $x=x_0$ 及 $x$ 轴所围成区域的面积为 4，且 $f(0)=2$，求 $f(x)$ 的表达式.
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1988 数二 7])[
+作函数 $y=6/(x^2-2x+4)$ 的图形，并填写下表.
+#table(columns: (1fr, 1fr), stroke: 0.4pt, [单调增加区间], [], [单调减少区间], [], [极值点], [], [极值], [], [凹（∪）区间], [], [凸（∩）区间], [], [拐点], [], [渐近线], [])
+]
+
+#ezexam.question(label: n => [1989 数一 2（1）、数二 2（1）])[
+当 $x>0$ 时，曲线 $y=x sin(1/x)$（　）.
+#choices([有且仅有水平渐近线.],[有且仅有铅直渐近线.],[既有水平渐近线，也有铅直渐近线.],[既无水平渐近线，也无铅直渐近线.])
+]
+
+#ezexam.question(label: n => [1989 数二 7])[
+对函数 $y=(x+1)/x^2$ 填写下表.
+#table(columns: (1fr, 1fr), stroke: 0.4pt, [单调减少区间], [], [单调增加区间], [], [极值点], [], [极值], [], [凹（∪）区间], [], [凸（∩）区间], [], [拐点], [], [渐近线], [])
+]
+
+#ezexam.question(label: n => [1989 数四 5])[
+已知函数 $y=(2x^2)/(1-x)^2$，试求其单调区间、极值点及图形的凹凸、拐点和渐近线，并画出函数的图形.
+]
+
+#ezexam.question(label: n => [1991 数一 2（1）、数二 2（1）、数三 2（4）])[
+曲线 $y=(1+e^(-x^2))/(1-e^(-x^2))$
+#choices([没有渐近线.],[仅有水平渐近线.],[仅有铅直渐近线.],[既有水平渐近线又有铅直渐近线.])
+]
+
+#ezexam.question(label: n => [1991 数三 2（1）])[
+若曲线 $y=x^2+a x+b$ 和 $2y=-1+x y^3$ 在点 $(1,-1)$ 处相切，其中 $a,b$ 是常数，则
+#choices([$a=0,b=-2$.],[$a=1,b=-3$.],[$a=-3,b=1$.],[$a=-1,b=-1$.])
+]
+
+#ezexam.question(label: n => [1992 数一 2（3）])[
+在曲线 $x=t,y=-t^2,z=t^3$ 的所有切线中，与平面 $x+2y+z=4$ 平行的切线（　）.
+#choices([只有1条.],[只有2条.],[至少有3条.],[不存在.])
+]
+
+#ezexam.question(label: n => [1993 数三 1（5）])[
+已知曲线 $y=f(x)$ 过点 $(0,-1/2)$，且其上任一点 $(x,y)$ 处的切线斜率为 $x ln(1+x^2)$，则 $f(x)=$ #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1994 数三 2（4）])[
+曲线 $y=e^(1/x^2)arctan((x^2+x+1)/((x-1)(x+2)))$ 的渐近线有（　）.
+#choices[1条][2条][3条][4条]
+]
+
+#ezexam.question(label: n => [1994 数三 5])[
+设 $y=(x^3+4)/x^2$.
+
+（1）求函数的增减区间及极值；
+
+（2）求函数图象的凹凸区间及拐点；
+
+（3）求其渐近线；
+
+（4）作出其图形.
+]
+
+#ezexam.question(label: n => [1994 数四 2（1）、数五 2（1）])[
+曲线 $y=e^(1/x^2)arctan((x^2+x-1)/((x+1)(x-2)))$ 的渐近线有（　）.
+#choices[1条][2条][3条][4条]
+]
+
+#ezexam.question(label: n => [1995 数三 1（5）])[
+曲线 $y=x^2 e^(-x^2)$ 的渐近线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1998 数二 1（5）])[
+曲线 $y=x ln(e+frac(1,x))$（$x>0$）的渐近线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [1998 数二 10])[
+设 $y=y(x)$ 是一向上凸的连续曲线，其上任意一点 $(x,y)$ 处的曲率为 $frac(1,sqrt(1+y'^2))$，且此曲线上点 $(0,1)$ 处的切线方程为 $y=x+1$，求该曲线的方程，并求函数 $y=y(x)$ 的极值.
+]
+
+#ezexam.question(label: n => [1999 数二 7])[
+已知函数 $y=frac(x^3,(x-1)^2)$，求
+
+（1）函数的增减区间及极值；
+
+（2）函数图形的凹凸区间及拐点；
+
+（3）函数图形的渐近线.
+]
+
+#ezexam.question(label: n => [2000 数一 1（2）])[
+曲面 $x^2+2y^2+3z^2=21$ 在点 $(1,-2,2)$ 的法线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2000 数三 6])[
+求函数 $y=(x-1)e^(pi/2+arctan x)$ 的单调区间和极值，并求该函数图形的渐近线.
+]
+
+#ezexam.question(label: n => [2000 数二 1（4）])[
+曲线 $y=(2x-1)e^(1/x)$ 的斜渐近线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2003 数三 1（2）])[
+已知曲线 $y=x^3-3a^2 x+b$ 与 $x$ 轴相切，则 $b^2$ 可以通过 $a$ 表示为 $b^2=$#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2003 数四 2（1）])[
+曲线 $y=x e^(1/x^2)$（　）.
+#choices[仅有水平渐近线.][仅有铅直渐近线.][既有铅直又有水平渐近线.][既有铅直又有斜渐近线.]
+]
+
+#ezexam.question(label: n => [2005 数一 1])[
+曲线 $y=x^2/(2x+1)$ 的斜渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2005 数二 2])[
+曲线 $y=(1+x)^(3/2)/sqrt(x)$ 的斜渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2006 数二 1])[
+曲线 $y=(x+4sin x)/(5x-2cos x)$ 的水平渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2007 数一 2、数二 5、数三 6、数四 6])[
+曲线 $y=1/x+ln(1+e^x)$ 渐近线的条数为
+#choices[0.][1.][2.][3.]
+]
+
+#ezexam.question(label: n => [2009 数二 5])[
+若 $f''(x)$ 不变号，且曲线 $y=f(x)$ 在点 $(1,1)$ 处的曲率圆为 $x^2+y^2=2$，则函数 $f(x)$ 在区间 $(1,2)$ 内
+#choices([有极值点，无零点.],[无极值点，有零点.],[有极值点，有零点.],[无极值点，无零点.])
+]
+
+#ezexam.question(label: n => [2010 数二 3])[
+曲线 $y=x^2$ 与曲线 $y=a ln x(a!=0)$ 相切，则 $a=$
+#choices([$4e$.],[$3e$.],[$2e$.],[$e$.])
+]
+
+#ezexam.question(label: n => [2010 数二 10])[
+曲线 $y=(2x^3)/(x^2+1)$ 的渐近线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2011 数三 11])[
+曲线 $tan(x+y+pi/4)=e^y$ 在点 $(0,0)$ 处的切线方程为 #fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2012 数一 1、数二 1、数三 1])[
+曲线 $y=(x^2+x)/(x^2-1)$ 的渐近线的条数为
+#choices([0.],[1.],[2.],[3.])
+]
+
+#ezexam.question(label: n => [2012 数二 13])[
+曲线 $y=x^2+x (x<0)$ 上曲率为 $sqrt(2)/2$ 的点的坐标是#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2014 数一 1、数二 2、数三 2])[
+下列曲线中有渐近线的是
+#choices([$y=x+sin x$.],[$y=x^2+sin x$.],[$y=x+sin(1/x)$.],[$y=x^2+sin(1/x)$.])
+]
+
+#ezexam.question(label: n => [2014 数二 4])[
+曲线 $cases(x=t^2+7,y=t^2+4t+1)$ 上对应于 $t=1$ 的点处的曲率半径是
+#choices([$sqrt(10)/50$.],[$sqrt(10)/100$.],[$10sqrt(10)$.],[$5sqrt(10)$.])
+]
+
+#ezexam.question(label: n => [2016 数二 9])[
+曲线 $y=x^3/(1+x^2)+arctan(1+x^2)$ 的斜渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2017 数二 9])[
+曲线 $y=x(1+arcsin(2/x))$ 的斜渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2018 数二 12])[
+曲线 $cases(x=cos^3 t,y=sin^3 t)$ 在 $t=pi/4$ 对应点处的曲率为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2019 数二 6])[
+设函数 $f(x),g(x)$ 的二阶导数在 $x=a$ 处连续，则 $lim_(x->a)(f(x)-g(x))/(x-a)^2=0$ 是两条曲线 $y=f(x),y=g(x)$ 在 $x=a$ 对应的点处相切及曲率相等的（　）.
+#choices([充分不必要条件.],[充分必要条件.],[必要不充分条件.],[既不充分又不必要条件.])
+]
+
+#ezexam.question(label: n => [2019 数二 10])[
+曲线 $cases(x=t-sin t,y=1-cos t)$ 在 $t=3pi/2$ 对应点处的切线在 $y$ 轴上的截距为#fillin[].
+]
+
+#ezexam.question(label: n => [2020 数三 10])[
+曲线 $x+y+e^(2x y)=0$ 在点 $(0,-1)$ 处的切线方程为#fillin[].
+]
+
+#ezexam.question(label: n => [2020 数二 15])[
+求曲线 $y=x^(1+x)/(1+x)^x$（$x>0$）的斜渐近线方程.
+]
+
+#ezexam.question(label: n => [2021 数二 18])[
+已知函数 $f(x)=x abs(x)/(1+x)$，求曲线 $y=f(x)$ 的凹凸区间及渐近线.
+]
+
+#ezexam.question(label: n => [2023 数一 1、数二 1])[
+曲线 $y=x ln(e+1/(x-1))$ 的斜渐近线方程为（　）.
+#choices([$y=x+e$.],[$y=x+1/e$.],[$y=x$.],[$y=x-1/e$.])
+]
+
+#ezexam.question(label: n => [2023 数二 14])[
+曲线 $3x^3=y^5+2y^3$ 在 $x=1$ 对应点处的法线斜率为#fillin[].
+]
+
+#ezexam.question(label: n => [2024 数二 11])[
+曲线 $y^2=x$ 在点 $(0,0)$ 处的曲率圆方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2025 数三 11])[
+设 $g(x)$ 是函数 $f(x)=1/2 ln((3+x)/(3-x))$ 的反函数，则曲线 $y=g(x)$ 的渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2025 数二 12])[
+曲线 $y=root(3,x^3-3x^2+1)$ 的渐近线方程为#fillin(len: 4em)[].
+]
+
+#ezexam.question(label: n => [2026 数三 1])[
+曲线 $y=x e^(1/x)$（　）.
+#choices([无水平渐近线，无铅直渐近线.],[有水平渐近线，有铅直渐近线.],[无水平渐近线，有铅直渐近线.],[有水平渐近线，无铅直渐近线.])
+]
+
+#ezexam.question(label: n => [2026 数二 13])[
+曲线 $x^2+2sqrt(3)x y+y^2=1$ 在点 $(0,1)$ 处的曲率半径为#fillin(len: 4em)[].
+]

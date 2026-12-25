@@ -56,3 +56,14 @@ $f(x)=abs(x sin x)e^(cos x),-infinity<x<+infinity$ 是（　）.
 #choices([$f(-x)=cases(-x^2 & x<=0,-(x^2+x) & x>0)$],[$f(-x)=cases(-(x^2+x) & x>0,x^2 & x<=0)$],[$f(-x)=cases(x^2 & x<=0,x^2-x & x>0)$],[$f(-x)=cases(x^2-x & x<=0,x^2 & x>0)$])
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1997 数二 2（5）])[
+设 $g(x)=cases(2-x & quad x<=0,x+2 & quad x>0)$，$f(x)=cases(x^2 & quad x<0,-x & quad x>=0)$，则 $g[f(x)]=$（　）.
+#choices[$cases(2+x^2 & quad x<0,2-x & quad x>=0)$][$cases(2-x^2 & quad x<0,2+x & quad x>=0)$][$cases(2-x^2 & quad x<0,2-x & quad x>=0)$][$cases(2+x^2 & quad x<0,2+x & quad x>=0)$]
+]
+
+#ezexam.question(label: n => [2001 数二 2（1）])[
+设 $f(x)=cases(1 & |x|<=1,0 & |x|>1)$，则 $f{f[f(x)]}$ 等于（　）.
+#choices[$0$.][$1$.][$cases(1 & |x|<=1,0 & |x|>1)$.][$cases(0 & |x|<=1,1 & |x|>1)$.]
+]

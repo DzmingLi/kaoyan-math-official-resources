@@ -191,3 +191,12 @@ $ lim_(t->0^+) ((a+b t)e^t-1)/t=lim_(t->0^+) ((1+b t)e^t-1)/t \
 B.
 ]
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [2024 数一 11])[
+若 $lim_(x->0) ((1+a x^2)^(sin x)-1)/x^3=6$，则 $a=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$6$.
+]
+]

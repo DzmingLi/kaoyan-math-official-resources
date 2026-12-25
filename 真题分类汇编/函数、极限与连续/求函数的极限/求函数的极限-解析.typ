@@ -1011,3 +1011,125 @@ $ p=[p_e^3+(1-p_e^3)e^(-3k b t)]^(1/3). $
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1987 数三 1（1）、数四 1（1）])[
+$lim_(x->0)e^(1/x)=infinity$.（　）
+#ezexam.solution(show-number: false)[
+由于 $lim_(x->0^+) e^(1/x)=+infinity$，$lim_(x->0^-) e^(1/x)=0$，故题设错误. 注　此题实际考查函数极限存在的充要条件：左、右极限存在且相等.
+]
+]
+
+#ezexam.question(label: n => [1988 数三 1（1）、数四 1（1）])[
+若 $lim_(x->x_0)f(x)$ 与 $lim_(x->x_0)f(x)g(x)$ 均存在，则 $lim_(x->x_0)g(x)$ 必存在.（　）
+#ezexam.solution(show-number: false)[
+错误. 举反例：$lim_(x->0)x=0,lim_(x->0)x dot frac(1,x)=1$，但 $lim_(x->0)frac(1,x)$ 不存在. 注：此题实际考查极限的四则运算法则中的乘法和除法法则. 事实上，$g(x)=frac(f(x)g(x),f(x))$，故如果 $lim_(x->x_0)f(x)$ 不为零，则 $lim_(x->x_0)g(x)$ 存在且等于 $frac(lim_(x->x_0)f(x)g(x),lim_(x->x_0)f(x))$.
+]
+]
+
+#ezexam.question(label: n => [2000 数三 2（1）])[
+设对任意的 $x$，总有 $phi(x)<=f(x)<=g(x)$，且 $lim_(x->infinity)[g(x)-phi(x)]=0$，则 $lim_(x->infinity)f(x)$（　）.
+#choices[存在且等于零.][存在但不一定为零.][一定不存在.][不一定存在.]
+#ezexam.solution(show-number: false)[
+D.
+]
+]
+
+#ezexam.question(label: n => [2004 数三 8、数四 8])[
+设 $f(x)$ 在 $(-infinity,+infinity)$ 内有定义，且 $lim_(x->infinity) f(x)=a$，$g(x)=cases(f(1/x) & x!=0,0 & x=0)$，则
+#choices([$x=0$ 必是 $g(x)$ 的第一类间断点.],[$x=0$ 必是 $g(x)$ 的第二类间断点.],[$x=0$ 必是 $g(x)$ 的连续点.],[$g(x)$ 在点 $x=0$ 处的连续性与 $a$ 的取值有关.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]
+
+#ezexam.question(label: n => [2010 数三 4])[
+设 $f(x)=ln^10 x,g(x)=x,h(x)=e^(x/10)$，则当 $x$ 充分大时有
+#choices([$g(x)<h(x)<f(x)$.],[$h(x)<g(x)<f(x)$.],[$f(x)<g(x)<h(x)$.],[$g(x)<f(x)<h(x)$.])
+#ezexam.solution(show-number: false)[
+C.
+]
+]
+
+#ezexam.question(label: n => [2015 数二 2])[
+函数 $f(x)=lim_(t->0)(1+(sin t)/x)^(x^2/t)$ 在 $(-infinity,+infinity)$ 内
+#choices([连续.], [有可去间断点.], [有跳跃间断点.], [有无穷间断点.])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2019 数二 9])[
+求 $lim_(x->0)(x+2^x)^(2/x)=$#fillin[].
+#ezexam.solution(show-number: false)[
+$4e^2$.
+]
+]
+
+#ezexam.question(label: n => [2020 数一 9])[
+求 $lim_(x->0)[1/(e^x-1)-1/(ln(1+x))]=$#fillin[].
+#ezexam.solution(show-number: false)[
+$-1$.
+]
+]
+
+#ezexam.question(label: n => [2020 数三 1])[
+设 $lim_(x->a)(f(x)-a)/(x-a)=b$，则 $lim_(x->a)(sin f(x)-sin a)/(x-a)=$（　）.
+#choices([$b sin a$.],[$b cos a$.],[$b sin f(a)$.],[$b cos f(a)$.])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2021 数三 17])[
+已知 $lim_(x->0)[a arctan(1/x)+(1+abs(x))^(1/x)]$ 存在，求 $a$ 的值.
+#ezexam.solution(show-number: false)[
+左右极限存在且相等，分别为
+$ lim_(x->0^-)[a arctan(1/x)+(1+abs(x))^(1/x)]=-pi a/2+1/e, $
+$ lim_(x->0^+)[a arctan(1/x)+(1+abs(x))^(1/x)]=pi a/2+e. $
+令二者相等，得 $a=(1-e^2)/(pi e)$.
+]
+]
+
+#ezexam.question(label: n => [2022 数二 11、数三 11])[
+求 $lim_(x->0)((1+e^x)/2)^(cot x)=$#fillin[].
+#ezexam.solution(show-number: false)[
+$sqrt(e)$. 分析　本题考查极限运算和重要极限. 解　写成
+$ ((1+e^x)/2)^(cot x)=[(1+(e^x-1)/2)^(2/(e^x-1))]^((e^x-1)/(2tan x)). $
+第一个因子的极限为 $e$，外层指数极限为 $1/2$，故所求极限为 $sqrt(e)$. 典型错误　等价无穷小使用不当，运算出错，或只求出指数中的 $1/2$ 就作答.
+]
+]
+
+#ezexam.question(label: n => [2023 数三 11])[
+求 $lim_(x->infinity)x^2(2-x sin(1/x)-cos(1/x))=$#fillin[].
+#ezexam.solution(show-number: false)[
+$2/3$. 分析　本题考查未定式极限，可用洛必达法则或泰勒公式. 解法1　令 $t=1/x$，则
+$ lim_(x->infinity)x^2(2-x sin(1/x)-cos(1/x))=lim_(t->0)[(1-cos t)/t^2+(t-sin t)/t^3] $
+$ =1/2+lim_(t->0)(1-cos t)/(3t^2)=1/2+1/6=2/3. $
+
+解法2　当 $x->infinity$ 时，
+$ sin(1/x)=1/x-1/(6x^3)+o(1/x^3)，quad cos(1/x)=1-1/(2x^2)+o(1/x^2). $
+代入得原式为 $1/6+1/2+o(1)$，极限为 $2/3$. 典型错误　不能根据函数类型选择正确方法；计算错误.
+]
+]
+
+#ezexam.question(label: n => [2025 数一 11])[
+$lim_(x->0^+) (x^x-1)/(ln x dot ln(1-x))=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$-1$.
+]
+]
+
+#ezexam.question(label: n => [2026 数一 12、数二 12])[
+$lim_(x->0) (1/x-ln(1+x)/(x sin x))=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$1/2$.
+]
+]
+
+#ezexam.question(label: n => [2026 数三 12])[
+$lim_(x->0) 1/x (sqrt(1+x^2)/(sin x)-1/(tan x))=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$1$.
+]
+]

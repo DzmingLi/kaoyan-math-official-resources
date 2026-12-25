@@ -546,3 +546,49 @@ D.
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1990 数二 2（2）])[
+设函数 $f(x)$ 在 $(-infinity,+infinity)$ 上连续，则 $dif[integral f(x)dif x]$ 等于（　）.
+#choices([$f(x)$],[$f(x)dif x$],[$f(x)+C$],[$f'(x)dif x$])
+#ezexam.solution(show-number: false)[
+$ dif[integral f(x)dif x]=[integral f(x)dif x]'dif x=f(x)dif x. $
+应选 B.
+]
+]
+
+#ezexam.question(label: n => [1999 数四 6])[
+设 $F(x)$ 为 $f(x)$ 的原函数，且当 $x>=0$ 时，
+$ f(x)F(x)=frac(x e^x,2(1+x)^2). $
+已知 $F(0)=1$，$F(x)>0$，试求 $f(x)$.
+#ezexam.solution(show-number: false)[
+由 $F'(x)=f(x)$，有
+$ 2F(x)F'(x)=frac(x e^x,(1+x)^2). quad "（1分）" $
+于是，由
+$ integral 2F(x)F'(x)dif x=integral frac(x e^x,(1+x)^2)dif x, quad "（2分）" $
+得
+$ F^2(x)=frac(e^x,1+x)+C. quad "（4分）" $
+由 $F(0)=1$ 和 $F^2(0)=1+C$，得 $C=0$. 从而
+$ F(x)=sqrt(frac(e^x,1+x)) quad (F(x)>0), quad "（5分）" $
+$ f(x)=frac(x e^(x/2),2(1+x)^(3/2)). quad "（6分）" $
+]
+]
+
+#ezexam.question(label: n => [2019 数二 16])[
+求不定积分 $integral (3x+6)/((x-1)^2(x^2+x+1))dif x$.
+#ezexam.solution(show-number: false)[
+设
+$ (3x+6)/((x-1)^2(x^2+x+1))=A/(x-1)+B/(x-1)^2+(C x+D)/(x^2+x+1). $
+比较系数得 $A=-2,B=3,C=2,D=1$. 故
+$ I=-2integral dif x/(x-1)+3integral dif x/(x-1)^2+integral (2x+1)/(x^2+x+1)dif x
+=-2ln abs(x-1)-3/(x-1)+ln(x^2+x+1)+C. $
+]
+]
+
+#ezexam.question(label: n => [2023 数二 2、数三 2])[
+函数 $f(x)=cases(1/sqrt(1+x^2) & x<=0,(x+1)cos x & x>0)$ 的一个原函数为（　）.
+#choices([$F(x)=cases(ln(sqrt(1+x^2)-x) & x<=0,(x+1)cos x-sin x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)-x)+1 & x<=0,(x+1)cos x-sin x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)+x) & x<=0,(x+1)sin x+cos x & x>0)$.],[$F(x)=cases(ln(sqrt(1+x^2)+x)+1 & x<=0,(x+1)sin x+cos x & x>0)$.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]

@@ -422,3 +422,167 @@ A.
 ]
 ]
 
+*补充题目*
+
+#ezexam.question(label: n => [1995 数一 2（2）、数二 2（2）])[
+设在 $[0,1]$ 上 $f''(x)>0$，则下列大小顺序正确的是（　）.
+#choices[$f'(1)>f'(0)>f(1)-f(0)$][$f'(1)>f(1)-f(0)>f'(0)$][$f(1)-f(0)>f'(1)>f'(0)$][$f'(1)>f(0)-f(1)>f'(0)$]
+#ezexam.solution(show-number: false)[
+B. 由中值定理，$f(1)-f(0)=f'(xi)$，$0<xi<1$；而 $f'$ 严格递增.
+]
+]
+
+#ezexam.question(label: n => [1995 数三 2（4）])[
+设函数 $f(x)$ 在 $[0,1]$ 上 $f'''(x)>0$，且 $f''(0)=0$，则下列大小顺序正确的是（　）.
+#choices[$f'(1)>f'(0)>f(1)-f(0)$][$f'(1)>f(1)-f(0)>f'(0)$][$f(1)-f(0)>f'(1)>f'(0)$][$f'(1)>f(0)-f(1)>f'(0)$]
+#ezexam.solution(show-number: false)[
+B. 由条件，$f''(x)>0$（$0<x<=1$），所以 $f'$ 严格递增，再用中值定理即可.
+]
+]
+
+#ezexam.question(label: n => [1995 数四 1（2）、数五 1（2）])[
+设 $Z=x y f(y/x)$，$f(u)$ 可导，则 $x Z_x+y Z_y=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$Z_x=y f(y/x)-y^2 (f'(y/x))/x$，$Z_y=x f(y/x)+y f'(y/x)$，相加得 $x Z_x+y Z_y=2Z$.
+]
+]
+
+#ezexam.question(label: n => [1995 数四 1（3）、数五 1（3）])[
+设 $f'(ln x)=1+x$，则 $f(x)=$ #fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+令 $t=ln x$，则 $f'(t)=1+e^t$，故 $f(x)=x+e^x+C$.
+]
+]
+
+#ezexam.question(label: n => [1996 数三 2（3）])[
+设 $f(x)$ 处处可导，则（　）.
+#choices[当 $lim_(x arrow -infinity)f(x)=-infinity$，必有 $lim_(x arrow -infinity)f'(x)=-infinity$][当 $lim_(x arrow -infinity)f'(x)=-infinity$，必有 $lim_(x arrow -infinity)f(x)=-infinity$][当 $lim_(x arrow +infinity)f(x)=+infinity$，必有 $lim_(x arrow +infinity)f'(x)=+infinity$][当 $lim_(x arrow +infinity)f'(x)=+infinity$，必有 $lim_(x arrow +infinity)f(x)=+infinity$]
+#ezexam.solution(show-number: false)[
+D. 当 $x$ 充分大时 $f'(x)>1$，由中值定理，$f(x)>f(M)+x-M arrow +infinity$.A、C可用 $f(x)=x$ 否定，B可用 $f(x)=x^2$ 否定.
+]
+]
+
+#ezexam.question(label: n => [1996 数五 2（2）])[
+下述各选项正确的是（　）.
+#choices[若 $lim_(x arrow +infinity)f'(x)=+infinity$，则 $lim_(x arrow +infinity)f(x)=+infinity$][若 $lim_(x arrow +infinity)f(x)=+infinity$，则 $lim_(x arrow +infinity)f'(x)=+infinity$][若 $lim_(x arrow -infinity)f'(x)=-infinity$，则 $lim_(x arrow -infinity)f(x)=-infinity$][若 $lim_(x arrow -infinity)f(x)=-infinity$，则 $lim_(x arrow -infinity)f'(x)=-infinity$]
+#ezexam.solution(show-number: false)[
+A. 充分大的 $x$ 上有 $f'(x)>1$，由中值定理 $f(x)>f(M)+x-M$，故趋于正无穷. 其余选项分别可用 $f(x)=x$、$f(x)=x^2$、$f(x)=x$ 否定.
+]
+]
+
+#ezexam.question(label: n => [2000 数一 2（1）])[
+设 $f(x),g(x)$ 是恒大于零的可导函数，且 $f'(x)g(x)-f(x)g'(x)<0$，则当 $a<x<b$ 时，有（　）.
+#choices[$f(x)g(b)>f(b)g(x)$.][$f(x)g(a)>f(a)g(x)$.][$f(x)g(x)>f(b)g(b)$.][$f(x)g(x)>f(a)g(a)$.]
+#ezexam.solution(show-number: false)[
+A.
+]
+]
+
+#ezexam.question(label: n => [2000 数二 2（3）])[
+设函数 $f(x),g(x)$ 是大于零的可导函数，且 $f'(x)g(x)-f(x)g'(x)<0$，则当 $a<x<b$ 时，有（　）.
+#choices[$f(x)g(b)>f(b)g(x)$.][$f(x)g(a)>f(a)g(x)$.][$f(x)g(x)>f(b)g(b)$.][$f(x)g(x)>f(a)g(a)$.]
+#ezexam.solution(show-number: false)[
+A.
+]
+]
+
+#ezexam.question(label: n => [2002 数二 5])[
+已知函数 $f(x)$ 在 $(0,+infinity)$ 内可导，$f(x)>0,lim_(x->+infinity) f(x)=1$，且满足
+$ lim_(h->0) ((f(x+h x))/(f(x)))^(1/h)=e^(1/x), $
+求 $f(x)$.
+#ezexam.solution(show-number: false)[
+*解* 设 $y=((f(x+h x))/(f(x)))^(1/h)$，则 $ln y=1/h ln((f(x+h x))/(f(x)))$. 因为
+$ lim_(h->0) ln y&=lim_(h->0) 1/h ln((f(x+h x))/(f(x))) \
+&=lim_(h->0) (x[ln f(x+h x)-ln f(x)])/(h x)=x[ln f(x)]', $
+故 $lim_(h->0) ((f(x+h x))/(f(x)))^(1/h)=e^(x[ln f(x)]')$. 由已知条件得 $e^(x[ln f(x)]')=e^(1/x)$，因此 $x[ln f(x)]'=1/x$，即 $[ln f(x)]'=1/x^2$. 解之得 $f(x)=C e^(-1/x)$. 由 $lim_(x->+infinity) f(x)=1$，得 $C=1$，故 $f(x)=e^(-1/x)$.
+]
+]
+
+#ezexam.question(label: n => [2004 数一 2])[
+已知 $f'(e^x)=x e^(-x)$，且 $f(1)=0$，则 $f(x)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$1/2 (ln x)^2$.
+]
+]
+
+#ezexam.question(label: n => [2004 数三 11、数四 11])[
+设 $f'(x)$ 在 $[a,b]$ 上连续，且 $f'(a)>0,f'(b)<0$，则下列结论中错误的是
+#choices([至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)>f(a)$.],[至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)>f(b)$.],[至少存在一点 $x_0 in (a,b)$，使得 $f'(x_0)=0$.],[至少存在一点 $x_0 in (a,b)$，使得 $f(x_0)=0$.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]
+
+#ezexam.question(label: n => [2012 数一 9])[
+若函数 $f(x)$ 满足方程 $f''(x)+f'(x)-2f(x)=0$ 及 $f''(x)+f(x)=2e^x$，则 $f(x)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$e^x$.
+]
+]
+
+#ezexam.question(label: n => [2014 数一 2、数二 3、数三 4])[
+设函数 $f(x)$ 具有2阶导数，$g(x)=f(0)(1-x)+f(1)x$，则在区间 $[0,1]$ 上
+#choices([当 $f'(x)>=0$ 时，$f(x)>=g(x)$.],[当 $f'(x)>=0$ 时，$f(x)<=g(x)$.],[当 $f''(x)>=0$ 时，$f(x)>=g(x)$.],[当 $f''(x)>=0$ 时，$f(x)<=g(x)$.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]
+
+#ezexam.question(label: n => [2017 数一 2、数三 3])[
+设函数 $f(x)$ 可导，且 $f(x)f'(x)>0$，则（　）.
+#choices([$f(1)>f(-1)$],[$f(1)<f(-1)$],[$abs(f(1))>abs(f(-1))$],[$abs(f(1))<abs(f(-1))$])
+#ezexam.solution(show-number: false)[
+C.
+]
+]
+
+#ezexam.question(label: n => [2018 数三 12])[
+设函数 $f(x)$ 满足 $f(x+Delta x)-f(x)=2x f(x)Delta x+o(Delta x)$（$Delta x->0$），且 $f(0)=2$，则 $f(1)=$#fillin(len: 4em)[].
+#ezexam.solution(show-number: false)[
+$2e$.
+]
+]
+
+#ezexam.question(label: n => [2020 数一 2])[
+设函数 $f(x)$ 在区间 $(-1,1)$ 内有定义，且 $lim_(x->0)f(x)=0$，则（　）.
+#choices([当 $lim_(x->0)f(x)/sqrt(abs(x))=0$ 时，$f(x)$ 在 $x=0$ 处可导.],[当 $lim_(x->0)f(x)/x^2=0$ 时，$f(x)$ 在 $x=0$ 处可导.],[当 $f(x)$ 在 $x=0$ 处可导时，$lim_(x->0)f(x)/sqrt(abs(x))=0$.],[当 $f(x)$ 在 $x=0$ 处可导时，$lim_(x->0)f(x)/x^2=0$.])
+#ezexam.solution(show-number: false)[
+C.
+]
+]
+
+#ezexam.question(label: n => [2020 数二 6])[
+设函数 $f(x)$ 在区间 $[-2,2]$ 上可导，且 $f'(x)>f(x)>0$，则（　）.
+#choices([$f(-2)/f(-1)>1$.],[$f(0)/f(-1)>e$.],[$f(1)/f(-1)<e^2$.],[$f(2)/f(-1)<e^3$.])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2022 数一 1])[
+设函数 $f(x)$ 满足 $lim_(x->1)f(x)/(ln x)=1$，则（　）.
+#choices([$f(1)=0$.],[$lim_(x->1)f(x)=0$.],[$f'(1)=1$.],[$lim_(x->1)f'(x)=1$.])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2024 数一 4])[
+设函数 $f(x)$ 在区间 $(-1,1)$ 内有定义，且 $lim_(x->0) f(x)=0$，则（　）.
+#choices([当 $lim_(x->0) f(x)/x=m$ 时，$f'(0)=m$.],[当 $f'(0)=m$ 时，$lim_(x->0) f(x)/x=m$.],[当 $lim_(x->0) f(x)/x=m$ 时，$f'(0)!=m$.],[当 $f'(0)=m$ 时，$lim_(x->0) f(x)/x!=m$.])
+#ezexam.solution(show-number: false)[
+B.
+]
+]
+
+#ezexam.question(label: n => [2025 数二 7])[
+设函数 $f(x)$ 连续，给出下列四个条件：
+
+① $lim_(x->0) (abs(f(x))-f(0))/x$ 存在；② $lim_(x->0) (f(x)-abs(f(0)))/x$ 存在；
+
+③ $lim_(x->0) abs(f(x))/x$ 存在；④ $lim_(x->0) (abs(f(x))-abs(f(0)))/x$ 存在. 其中能得到“$f(x)$ 在 $x=0$ 处可导”的条件的个数是（　）.
+#choices([1.],[2.],[3.],[4.])
+#ezexam.solution(show-number: false)[
+D.
+]
+]

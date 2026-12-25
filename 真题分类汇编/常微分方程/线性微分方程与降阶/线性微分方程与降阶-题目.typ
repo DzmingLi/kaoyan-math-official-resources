@@ -290,3 +290,35 @@ $y''-4y=e^(2x)$ 的通解为 $y=$ #fillin(len: 4em)[].
 
 （2）计算 $integral_1^2 y(x)sqrt(4-x^2) dif x$.
 ]
+
+*补充题目*
+
+#ezexam.question(label: n => [1997 数二 3（4）])[
+求微分方程 $(3x^2+2x y-y^2)dif x+(x^2-2x y)dif y=0$ 的通解.
+]
+
+#ezexam.question(label: n => [1999 数二 5])[
+求初值问题 $cases((y+sqrt(x^2+y^2))dif x-x dif y=0 quad (x>0),y|_(x=1)=0)$ 的解.
+]
+
+#ezexam.question(label: n => [2001 数二 5])[
+设 $rho=rho(x)$ 是抛物线 $y=sqrt(x)$ 上任一点 $M(x,y) (x>=1)$ 处的曲率半径，$s=s(x)$ 是该抛物线上介于点 $A(1,1)$ 与 $M$ 之间的弧长，计算 $3rho (dif^2 rho)/(dif s^2)-((dif rho)/(dif s))^2$ 的值.（在直角坐标系下曲率公式为 $K=|y''|/(1+y'^2)^(3/2)$）
+]
+
+#ezexam.question(label: n => [2002 数一 7、数三 7])[
+（1）验证函数 $y(x)=1+x^3/(3!)+x^6/(6!)+x^9/(9!)+dots+x^(3n)/((3n)!)+dots (-infinity<x<+infinity)$ 满足微分方程 $y''+y'+y=e^x$；
+
+（2）利用（1）的结果求幂级数 $sum_(n=0)^infinity x^(3n)/((3n)!)$ 的和函数.
+]
+
+#ezexam.question(label: n => [2021 数三 20])[
+设 $n$ 为正整数，$y=y_n(x)$ 是微分方程 $x y'-(n+1)y=0$ 满足条件 $y_n(1)=1/(n(n+1))$ 的解.
+
+（1）求 $y_n(x)$；
+
+（2）求级数 $sum_(n=1)^infinity y_n(x)$ 的收敛域及和函数.
+]
+
+#ezexam.question(label: n => [2022 数二 12])[
+已知函数 $y=y(x)$ 由方程 $x^2+x y+y^3=3$ 确定，则 $y''(1)=$#fillin[].
+]
