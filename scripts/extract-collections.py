@@ -233,7 +233,7 @@ def rewrite_images(text, source_path, target):
 
 
 def load_plan(root):
-    return json.loads((root / 'scripts/collections-plan.json').read_text())
+    return json.loads((root / '真题分类汇编/collections-plan.json').read_text())
 
 
 def render_collections(root, plan, output_root, from_year, through_year):

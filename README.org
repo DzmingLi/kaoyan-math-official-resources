@@ -63,7 +63,7 @@ nix build .#pdfs --out-link results
 nix build .#collections --out-link results-collections
 #+end_src
 
-分类汇编不提交派生 =.typ= 源文件，构建时由 =scripts/extract-collections.py= 根据 =scripts/collections-plan.json= 从历年真题源稿提取生成临时源稿，再由 Typst 编译。
+分类汇编不提交派生 =.typ= 源文件，构建时由 =scripts/extract-collections.py= 根据 =真题分类汇编/collections-plan.json= 从历年真题源稿提取生成临时源稿，再由 Typst 编译。
 
 例如，只构建截至2022年（含2022年）的分类汇编，将更新年份保留为整卷模拟：
 
