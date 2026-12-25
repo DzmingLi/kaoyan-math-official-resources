@@ -14,14 +14,13 @@
 
 ** 维护真题分类
 
-分类汇编仅从仓库现有历年真题筛选，不收录样卷或大纲章节例题。
+分类汇编仅从仓库现有历年真题筛选，不收录样卷或大纲章节例题。题目使用 =ezexam.question=，解析使用 =ezexam.solution=；同题合并标注真题题号。顶层分类为高数上、高数下、数三高数、线性代数、概率论与数理统计，各分类独立发布，原书勘误统一记录在 [[file:历年真题+参考解答/原书勘误.org][原书勘误]] 中。
 
-题目使用 =ezexam.question=，解析使用 =ezexam.solution=；同题合并标注真题题号。每个专题保留成对的题目与题目加解析源文件，各份源文件保持自包含并直接引入共用模板。顶层专题文件夹对应一个 Release，原书勘误统一记录在 [[file:历年真题+参考解答/原书勘误.org][原书勘误]] 中。
-
-直接修改历年试卷、参考解答源稿或分类汇编源文件，不维护派生的 =typ= 副本。修改后检查并用 Nix 构建：
+分类清单位于 =scripts/collections-plan.json=，构建时由 =scripts/extract-collections.py= 从历年真题与参考解答源稿提取生成临时 =.typ= 文件；分类汇编的派生 =.typ= 不纳入仓库管理。修改历年试卷、参考解答源稿或分类清单后检查并用 Nix 构建：
 
 #+begin_src sh
 nix develop
+python3 scripts/extract-collections.py --check
 nix build .#pdfs --out-link results
 nix build .#collections --out-link results-collections
 #+end_src

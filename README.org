@@ -18,7 +18,7 @@
 - =考试大纲/= ：按数学一、数学二、数学三维护现行考试大纲的内容，跟随每年发布的考试大纲更新。
 - =历年真题+参考解答/= ：各年份试卷与参考解答的 Typst 源文件。
 - [[file:旧版考试大纲解析/README.org][旧版考试大纲解析/]]：2008 年数学考试大纲解析中的“考试内容解析”部分，按学科、章节录入为 Org 文件。
-- =真题分类汇编/=：按专题整理历年真题，统一导出 A4 阅读版。
+- =真题分类汇编/=：按专题整理历年真题，构建时由脚本从历年真题源稿提取生成，统一导出 A4 阅读版。
 - =内容来源/= ：官方考试大纲、考试分析及真题解析书籍的扫描资料，用来备查。
 
 PDF 挂在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases][GitHub Releases]] ，随仓库更新自动构建。
@@ -27,17 +27,11 @@ PDF 挂在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases
 
 历年试卷统一发布在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/pdf-latest][PDF downloads]]。
 
-真题分类汇编按顶层专题独立发布：
+真题分类汇编按五个顶层分类独立发布：
 
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-函数、极限与连续][函数、极限与连续]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-一元函数微分学][一元函数微分学]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-不定积分][不定积分]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-定积分][定积分]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-无穷级数][无穷级数]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-常微分方程][常微分方程]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-向量代数与空间解析几何][向量代数与空间解析几何]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-多元函数微分学][多元函数微分学]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-多元函数积分学][多元函数积分学]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-高数上][高数上]]：数学二的全部高等数学内容（函数、极限与连续，一元函数微分学，一元函数积分学，多元函数微分学，二重积分，常微分方程）
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-高数下][高数下]]：数学一在数学二之外的高等数学内容（向量代数与空间解析几何，方向导数与梯度，三重积分、曲线积分与曲面积分，无穷级数）
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-数三高数][数三高数]]：含数学三及历史数四、数五、MBA试卷的高等数学题
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-线性代数][线性代数]]
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-概率论与数理统计][概率论与数理统计]]
 
@@ -63,13 +57,28 @@ nix build .#pdfs --out-link results
 
 *** 真题分类汇编
 
+统一使用A4纸张，默认构建1987—2026年的真题分类汇编，按高数上、高数下、数三高数、线性代数、概率论与数理统计五个顶层分类输出题目与解析 PDF：
+
 #+begin_src sh
 nix build .#collections --out-link results-collections
 #+end_src
 
-生成全部分类汇编的题目与解析 PDF，覆盖 11 个顶层分类、52 个专题，输出按顶层分类保存在 =results-collections/= 下。
+分类汇编不提交派生 =.typ= 源文件，构建时由 =scripts/extract-collections.py= 根据 =scripts/collections-plan.json= 从历年真题源稿提取生成临时源稿，再由 Typst 编译。
 
-各专题的题目与解析源文件均可单独编译，共用模板位于 [[file:真题分类汇编/template.typ][真题分类汇编/template.typ]]。构建脚本只负责批量编译，不维护派生源文件。
+例如，只构建截至2022年（含2022年）的分类汇编，将更新年份保留为整卷模拟：
+
+#+begin_src sh
+nix build --impure --file nix/collections-build.nix \
+  --arg throughYear 2022 \
+  --out-link results-collections
+#+end_src
+
+| 选项 | 作用 | 默认值 |
+|------+------|--------|
+| =--arg fromYear= | 起始年份，含该年 | 1987 |
+| =--arg throughYear= | 截止年份，含该年 | 2026 |
+
+起止年份可在1987—2026年内选择，空专题自动跳过。分类汇编只从现有历年真题提取，不收录样卷或大纲章节例题。共用模板位于 [[file:真题分类汇编/template.typ][真题分类汇编/template.typ]]。
 
 ** 友情链接
 

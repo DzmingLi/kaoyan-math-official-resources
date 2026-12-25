@@ -59,20 +59,14 @@
             '';
             installPhaseCommand = "true";
           };
-          collections = typixLib.mkTypstDerivation {
-            name = "math-topic-collections";
-            inherit src fontPaths;
-            emojiFont = null;
-            unstable_typstPackages = typstPackages;
-            nativeBuildInputs = [ pdfPython ];
-            buildPhaseTypstCommand = ''
-              python3 scripts/build-collections.py --output "$out"
-            '';
-            installPhaseCommand = "true";
+          collectionBuilds = import ./nix/collections.nix {
+            inherit pkgs lib typixLib fontPaths typstPackages src;
           };
+          inherit (collectionBuilds) collections mkCollections;
         in {
+          inherit mkCollections;
           packages = { default = pdfs; inherit pdfs collections; fonts = founderFonts; math-fonts = mathFonts; };
-          checks = { inherit pdfs; };
+          checks = { inherit pdfs collections; };
           devShell = typixLib.devShell {
             inherit fontPaths;
             emojiFont = null;
@@ -81,6 +75,7 @@
           };
         };
     in {
+      lib = forAllSystems (system: { inherit (buildFor system) mkCollections; });
       packages = forAllSystems (system: (buildFor system).packages);
       checks = forAllSystems (system: (buildFor system).checks);
       devShells = forAllSystems (system: { default = (buildFor system).devShell; });

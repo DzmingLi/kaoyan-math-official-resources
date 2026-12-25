@@ -17,5 +17,6 @@ results-*
 release/
 __pycache__/
 
-# Generated collection PDFs stay local.
+# Generated collection PDFs and temporary source trees stay local.
 /真题分类汇编/pdf/
+.collections-build-*/
