@@ -1,13 +1,76 @@
-#+title: kaoyan-math-official-resources
+#+title: 考研数学官方资料
 
-本仓库用于从历年的考试大纲中收集考研数学的真题。
+本仓库用于整理并收录全国硕士研究生招生考试数学（数学一、数学二、数学三，并保留历史上的数学四、数学五与 MBA 试卷）的官方相关资料，采用 Typst 作为排版语言，包括：
 
-[[file:考试大纲/][考试大纲]]按数学一、数学二、数学三组织，持续更新为最新版本。旧版的考试内容解析保存在 [[file:旧版考试大纲解析/][旧版考试大纲解析]]。
+- 官方发布的考试大纲
+- 历年真题与参考解答
+- 旧版考试大纲解析
+- 按专题整理的历年真题分类汇编
 
-1987—1990年的真题目前来自新华出版社出版的《历年考研数学真题解析及复习思路》（数学一至数学四各册），扫描件见 [[file:内容来源/][内容来源]]。
+这些资料主要来自历年教育部教育考试院（原教育部考试中心）出版的考试大纲、考试分析及大纲解析。1987—1990 年的真题目前来自新华出版社出版的《历年考研数学真题解析及复习思路》（数学一至数学四各册），扫描件见 [[file:内容来源/][内容来源]]。
 
-目前的试卷排版我随便排的，它也不具备什么现实依据。一个可能的方案是靠每年的考生回忆试卷尺寸，字体，间距什么的。如果你恰巧已经毕业了，你可以尝试报名考研来并在考场上尝试测量和记忆各种参数啥的。
+历年真题的原书勘误集中记录于 [[file:历年真题+参考解答/原书勘误.org][原书勘误]]，参考解答来源见 [[file:历年真题+参考解答/参考解答来源.org][参考解答来源]]。各分类专题的勘误分别保存在对应专题的 =原书勘误.org= 中。
 
-* 目前缺失并正在寻找的资料
+目前的试卷排版我随便排的，它也不具备什么现实依据。一个可能的方案是靠每年的考生回忆试卷尺寸，字体，间距什么的。如果你恰巧已经毕业了，你可以尝试报名考研并在考场上尝试测量和记忆各种参数啥的。
+
+** 目录
+
+- =考试大纲/= ：按数学一、数学二、数学三维护现行考试大纲的内容，跟随每年发布的考试大纲更新。
+- =历年真题+参考解答/= ：各年份试卷与参考解答的 Typst 源文件。
+- [[file:旧版考试大纲解析/README.org][旧版考试大纲解析/]]：2008 年数学考试大纲解析中的“考试内容解析”部分，按学科、章节录入为 Org 文件。
+- [[file:真题分类汇编/README.org][真题分类汇编/]]：按专题整理历年真题，仅收录至 2020 年，统一导出 A4 阅读版。
+- =内容来源/= ：官方考试大纲、考试分析及真题解析书籍的扫描资料，用来备查。
+
+PDF 挂在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases][GitHub Releases]] ，随仓库更新自动构建。
+
+** PDF 下载
+
+历年试卷统一发布在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/pdf-latest][PDF downloads]]。
+
+真题分类汇编按顶层专题独立发布：
+
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-一元函数微分学][一元函数微分学]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-不定积分][不定积分]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-函数、极限与连续][函数、极限与连续]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-定积分][定积分]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-无穷级数][无穷级数]]
+
+PDF 文件命名如下：
+
+- =年份-mathN.pdf= ：试卷阅读版，=N= 为 1—5；1995 年 MBA 试卷使用 =mathmba=。
+- =年份-mathN-print.pdf= ：小册子打印版，使用 ISO B4 横向纸张，100% 实际大小、双面短边翻转。
+- =年份-mathN-answers.pdf= 与 =年份-mathN-answers-print.pdf= ：参考答案阅读版、打印版。
+
+分类汇编按 =专题/专题-题目.pdf= 与 =专题/专题-解析.pdf= 命名，解析版包含题目与解析，统一使用 A4 阅读版，不提供小册子版。
+
+** 构建
+
+需要启用 Flakes 的 Nix。
+
+*** 历年试卷与参考答案
+
+#+begin_src sh
+nix build .#pdfs --out-link results
+#+end_src
+
+=nix build= 等价于默认构建历年试卷与参考答案。该目标一次生成所有阅读版及小册子打印版 PDF。
+
+*** 真题分类汇编
+
+#+begin_src sh
+nix build .#collections --out-link results-collections
+#+end_src
+
+各专题的题目与解析源文件均可单独编译，共用模板位于 [[file:真题分类汇编/template.typ][真题分类汇编/template.typ]]。构建脚本只负责批量编译，不维护派生源文件。
+
+*** 排版字体
+
+字体由 Nix 按锁定版本生成，无需在系统中另外安装。=nix build .#fonts= 与 =nix build .#math-fonts= 可单独构建所用的方正字体与数学字体。
+
+** 目前缺失并正在寻找的资料
 
 - 《1991年全国工学、经济学硕士研究生入学考试数学考试大纲》：已发行，尚未找到实体书或电子版。
+
+** 友情链接
+
+- [[https://github.com/DzmingLi/408-official-resources][408 官方考试资料]]：计算机学科专业基础（408）官方资料。
