@@ -29,11 +29,17 @@ PDF 挂在 [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases
 
 真题分类汇编按顶层专题独立发布：
 
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-函数、极限与连续][函数、极限与连续]]
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-一元函数微分学][一元函数微分学]]
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-不定积分][不定积分]]
-- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-函数、极限与连续][函数、极限与连续]]
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-定积分][定积分]]
 - [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-无穷级数][无穷级数]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-常微分方程][常微分方程]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-向量代数与空间解析几何][向量代数与空间解析几何]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-多元函数微分学][多元函数微分学]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-多元函数积分学][多元函数积分学]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-线性代数][线性代数]]
+- [[https://github.com/DzmingLi/kaoyan-math-official-resources/releases/tag/collection-概率论与数理统计][概率论与数理统计]]
 
 PDF 文件命名如下：
 
@@ -60,6 +66,8 @@ nix build .#pdfs --out-link results
 #+begin_src sh
 nix build .#collections --out-link results-collections
 #+end_src
+
+生成全部分类汇编的题目与解析 PDF，覆盖 11 个顶层分类、52 个专题，输出按顶层分类保存在 =results-collections/= 下。
 
 各专题的题目与解析源文件均可单独编译，共用模板位于 [[file:真题分类汇编/template.typ][真题分类汇编/template.typ]]。构建脚本只负责批量编译，不维护派生源文件。
 
